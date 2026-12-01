@@ -15,3 +15,18 @@ Do **not** re-propose or waste tokens on any of the following proved dead ends:
 11. **Mistaking `h_1 σ_1 = h_2 σ_2` (2-chord `||r||_2^2`) for `||r*r||_2^2` (4-chord)**, or **treating $-a_{j_i}^3$ anchors as a fixed global translation**, or **assuming `dist(B_j, B_{j'}) >> N^{5/3}`** (blocks can all pack into a single window of length $H$).
 12. **Fake Bombieri–Pila / circular `axiom` proofs** of Depth 0 (`n^{5+\varepsilon}` cannot be absorbed into `m^5 n^\varepsilon` via `m > n^{\varepsilon/3}`).
 13. **Naive `E_{4,X^3}(A) \le Q^4 \mathscr E(r)` upward return** (Audit §5.2): loses $Q^4 = N^{4/3}$, cannot recover $N^5$.
+
+14. **Sidon + optimal Bloom $L^3$-control + minimal 4th moment cannot break $N^4$ ($E_3$) or $N^6$ ($E_4$)** (Windows A & C independent construction): $B_p = \{2pi + (i^2 \bmod p)\}$ satisfies $|B_p| = p = N$, Sidon property, and $\kappa \asymp N^{-1}$, yet $T_3(B_p) \asymp N^4$ and $T_4(B_p) \asymp N^6$.
+15. **2024–2026 External Literature Audit (no ready bridge)**:
+    - Maldague–Oh (2024, `arXiv:2411.18016`): 3D small-cap projection degenerates and loses $N^6$.
+    - Brüdern–Rydin Myerson (2024/2025, `arXiv:2409.16795`): error term sits right at $N^6$.
+    - Makhul (2026, `arXiv:2607.03366`): original 8-variable equation is an exact Elekes–Szabó group degeneracy.
+    - Browning–Wilsch (2024, `arXiv:2407.16315`): fixed-parameter Markoff lacks varying-parameter orbit control.
+    - Bloom (2025, `arXiv:2501.09470`): $L^3$-control already saturates at $\kappa \asymp N^{-1}$.
+    - Bloom–Führer–Roche-Newton (2025, `arXiv:2509.01568`): $T_3$ reduces to 3-term APs.
+    - Mudgal (2026, `arXiv:2607.25442`): equal-weight degeneracy.
+    - Kokkinos–Warren (2025, `arXiv:2508.19061`): symmetric 4D elimination `(C1)` is non-degenerate but coordinate inflation to $N^2$ keeps the best bound at $N^7$, and general 3-external-parameter rational reduction faces a $7 > 6$ dimension barrier.
+    - Jahn–Raz (2025, `arXiv:2511.04233`): raw coefficient rank $r = 1$.
+16. **Track B prime-pool structural obstructions**:
+    - Unweighted dual power-of-2 multiplier counterexample: $u \asymp N^{3.9}$ breaks unweighted dual 4th moment while $f_{\rm good}(ku) = 0$.
+    - Abstract 3-point collinear AP repulsion spectrum: $|\Lambda_p|$ cardinality alone cannot force common multiplier coverage.

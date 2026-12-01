@@ -147,5 +147,44 @@
     "conclusion": "9 zero-sorry modules (FourDistinctBlockSpectrum, CubicChordFiniteDiff, RatioChordAndGcdBudget, DivisorBounds, etc.)",
     "lean_verified": true,
     "global_exponent_gain": 0
+  },
+  {
+    "id": "WindowA_LargePrimeEquiv",
+    "status": "verified",
+    "track": "Depth0_h2",
+    "assumptions": [
+      "deg(P)=3",
+      "P_R={R<=p<=2R, p=2 mod 3}",
+      "R=N^3"
+    ],
+    "conclusion": "avg_{p in P_R} (1/p) sum_{a!=0} |T_{P,p}(a)|^8 = E_{4,P}(A) + O_P(N^5 log N)",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "WindowA_FourierLevelSet",
+    "status": "verified",
+    "track": "Depth0_h2",
+    "assumptions": [
+      "deg(P)=3",
+      "4th_moment << M^eps N^5"
+    ],
+    "conclusion": "(1/p) sum_{|T_{P,p}(a)|<=N^{3/4}} |T_{P,p}(a)|^8 <<_{P,eps} M^eps N^5; remaining Fourier gap isolated to |T_{P,p}(a)| > N^{3/4}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "WindowB_AffineSpectralWindow",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "P={2H<=p<=4H, p=2 mod 3}",
+      "1<=u<=N^C",
+      "c_p in F_p",
+      "1<=R<=N^{1/100}"
+    ],
+    "conclusion": "(1/(K*R)) sum_{p nmid u} sum_{a in W_p(u,c_p;R)} hat{r}_p(a) <<_{eps,C} M^eps S R^{-1/4} (saves 1/400 at R=N^{1/100}, net margin 0.0014)",
+    "lean_verified": false,
+    "global_exponent_gain": 0.0025
   }
 ]

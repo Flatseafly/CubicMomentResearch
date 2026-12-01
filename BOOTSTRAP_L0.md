@@ -44,6 +44,9 @@ equivalently $\|T_P a\|_{L^8(\mathbb T)} \ll_{P,\varepsilon} M^\varepsilon \|a\|
 ### Exact Remaining Gap
 - **General intermediate sparsity** (critically $N \asymp M^{1/2}$): unconditional baseline is $N^6$, target is $N^5$ (any fixed power saving $N^{6-\delta}$ or $M^\varepsilon N^5$ is open).
 - Local rigidity tools (divisor bounds, 3-factor identities, mixed differences, BSG) each introduce a new free parameter when summed globally. What is missing is a **global mechanism coupling many local fibers simultaneously**.
+- **Two Converged Targets (Windows A/C)**:
+  - **(a) Cross-frequency joint repulsion on the high-amplitude Fourier level set** $|T_{P,p}(a)| > N^{3/4}$ (since `WindowA_FourierLevelSet` already closes $|T_{P,p}(a)| \le N^{3/4}$ to $M^\varepsilon N^5$).
+  - **(b) Mixed sixth-moment coupling** $\|1_B * 1_S\|_2^2 \ll M^\varepsilon N^{4-\eta}$ exploiting that $B = P(A)$ and $S = B + B$ share the exact same underlying cubic endpoints (or bypassing the 2D horizontal-separation injectivity loss in Lai–Wu Eq. (4.27)).
 
 *(Note: For the separate frozen-block subproblem `5b31165d` $\mathscr E(r) \ll M^\varepsilon N^{5-\delta_0}$, see L1 file `SUBPROBLEM_FROZEN.md`.)*
 
