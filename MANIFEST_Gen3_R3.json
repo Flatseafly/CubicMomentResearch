@@ -1,0 +1,54 @@
+{
+  "snapshot_id": "CMR-GEN3-R3-20261201",
+  "revision": 4,
+  "audit_report_ref": "AUDIT_GEN3_R2_20261201.md",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_Gen3_R3_20261201.zip",
+    "theorems": "THEOREMS_Gen3_R3.json",
+    "dependencies": "DEPENDENCIES_Gen3_R3.json",
+    "manifest": "MANIFEST_Gen3_R3.json",
+    "expert_brief": "Discovery/EXPERT_BRIEF_GEN3_R3.md"
+  },
+  "theorem_count": 51,
+  "dependency_nodes": 31,
+  "dependency_edges": 26,
+  "core_file_sha256": {
+    "AGENTS.md": "463160a4b5a573184fa0545828c68803707d1594458ffbf6316ef0b9142530b0",
+    "BOOTSTRAP_L0.md": "c4569a149c499e264177f92209082375734605ff1a72007a122786e4d3626346",
+    "TARGET.md": "a0ebce9532b61b85ba284033e9528f9447d7d89ba71c73a781f8d8210112f4ad",
+    "FRONTIER.md": "b5e1f53bdb77ba93b77326257b6a6d24b6b7efcd45b8dcac39ced90172adacc2",
+    "DEAD_ENDS.md": "3a28d6b85cd7e6dd299300ed306ee4f1ad39f62cab3e1978af9016a58a18dd09",
+    "THEOREMS.json": "8f0c2e5cd18fdc13f0a36c066df1fc17b90b80a20bd4b387178fbda7bf6480eb",
+    "DEPENDENCIES.json": "d1b1f7aeb918c902b592b9c37d1f47aa32a895a877ba3c36d9b5d9572b86c221",
+    "Discovery/HYPOTHESES.md": "ca1b4482dde41b9bc6a0e47e8650645d8e4ffb712acdf82ec6c732b7c0f7839b",
+    "Discovery/GENERATION_LOG.md": "5118889e113b7a561005a272080621eb6b84506bf08838d984ec2ef779d2de18",
+    "Discovery/EXPERT_LOG.md": "2f81ec0f8cea04be13aeacbcaa89e8b74e36b5c6ce6bcf61acba823ba9e5d4b7",
+    "Discovery/EXPERT_BRIEF_GEN3_R3.md": "95f5f6118f19b3a82a24d07df9602f52fdea305d57e34d42c4aa7b8884c62423",
+    "Rounds/GEN3_R1_RECORDS_20261201.md": "f1d78c08ffed6e6b64d1ef82ecfe898a150cb107c30a1ea22aa76ac1ebebeb6c",
+    "Rounds/GEN3_R2_RECORDS_20261201.md": "74efb2495f8a6197bde2c1139637607cb4ba78c994caa5ab0381b993605c4cfb",
+    "Rounds/AUDIT_GEN3_R2_20261201.md": "dae1f6990e6f786016535039819fc7c09185406b738319a8dcb2a3d7d2edcc50"
+  },
+  "archive_sha256": "89fce4ef77b24b949fce172237ad0d9e43c1ad7e56f140598270208d47adfdbc",
+  "window_read_allowlists": {
+    "Expert_Oracle_Targeted": [
+      "Discovery/EXPERT_BRIEF_GEN3_R3.md"
+    ],
+    "Window_A_TrueBlind": [
+      "Discovery/BLIND_SEEDS.md"
+    ],
+    "Window_B_ProofMode": [
+      "BOOTSTRAP_L0.md",
+      "FRONTIER.md",
+      "DEAD_ENDS.md",
+      "THEOREMS_Gen3_R3.json",
+      "OUT_WINDOW_B (Gen3-R2)"
+    ],
+    "Window_C_Adversarial": [
+      "BOOTSTRAP_L0.md",
+      "FRONTIER.md",
+      "DEAD_ENDS.md",
+      "THEOREMS_Gen3_R3.json",
+      "DEPENDENCIES_Gen3_R3.json"
+    ]
+  }
+}

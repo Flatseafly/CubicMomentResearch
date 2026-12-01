@@ -1,0 +1,62 @@
+{
+  "snapshot_id": "CMR-GEN3-R4-20261201",
+  "revision": 5,
+  "status": "REPOSITION_AND_ADMISSION_GATE",
+  "audit_report_ref": "Rounds/AUDIT_GEN3_R3_20261201.md",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_Gen3_R4_20261201.zip",
+    "theorems": "THEOREMS_Gen3_R4.json",
+    "dependencies": "DEPENDENCIES_Gen3_R4.json",
+    "manifest": "MANIFEST_Gen3_R4.json",
+    "blind_seeds_r4": "Discovery/BLIND_SEEDS_R4.md"
+  },
+  "theorem_count": 63,
+  "dependency_nodes": 46,
+  "dependency_edges": 41,
+  "core_file_sha256": {
+    "AGENTS.md": "463160a4b5a573184fa0545828c68803707d1594458ffbf6316ef0b9142530b0",
+    "BOOTSTRAP_L0.md": "ea928c4ba4bf89c53fac6319f3444027e9d2f9d218ed6cd7d0739e5e140cec60",
+    "TARGET.md": "a0ebce9532b61b85ba284033e9528f9447d7d89ba71c73a781f8d8210112f4ad",
+    "FRONTIER.md": "6e77da75e6431df8e79c75881408dce63601d139ac0060e774d978709fa66aaf",
+    "DEAD_ENDS.md": "c8405f9b7c866ca69f02675c20deb01bb9e9e051900a5c36555f017cd8c35a78",
+    "THEOREMS.json": "237c8b6b19e674b3dba96c98bbb9b4e8a8db0955159c5dda003039a8e6067822",
+    "DEPENDENCIES.json": "0247988ca6822ae2a134a108f02b2ff7724889ea7306cc415dc8ab1ae9db8cc0",
+    "Discovery/HYPOTHESES.md": "22fe6c20578b7be888b157c4ac196af75ec235eabca9dab309d28e415a75820e",
+    "Discovery/GENERATION_LOG.md": "8561ad2e4e844eb74ae56eb2e19b5a6a8ceea0874774cadac9fad63193dbaeec",
+    "Discovery/EXPERT_LOG.md": "1df5e67431446ca7d1d875def400d1b8231e718b407a88e18580a4fdfc397bcd",
+    "Discovery/EXPERT_BRIEF_GEN3_R3.md": "95f5f6118f19b3a82a24d07df9602f52fdea305d57e34d42c4aa7b8884c62423",
+    "Discovery/BLIND_SEEDS_R4.md": "f3d893d86bbb4f4dd30845823177a025e134efb929005a5551760319afab89b0",
+    "Rounds/GEN3_R1_RECORDS_20261201.md": "f1d78c08ffed6e6b64d1ef82ecfe898a150cb107c30a1ea22aa76ac1ebebeb6c",
+    "Rounds/GEN3_R2_RECORDS_20261201.md": "74efb2495f8a6197bde2c1139637607cb4ba78c994caa5ab0381b993605c4cfb",
+    "Rounds/AUDIT_GEN3_R2_20261201.md": "dae1f6990e6f786016535039819fc7c09185406b738319a8dcb2a3d7d2edcc50",
+    "Rounds/GEN3_R3_RECORDS_20261201.md": "c91e36954bf199f1c507ab9ff7f4598458c862e31c73a9eeae1b39b0ce1c46d6",
+    "Rounds/AUDIT_GEN3_R3_20261201.md": "93d8ee8dfd4970af386de9a5c4bee3c38f9375df76a17e093cd4eeda37af8bd5",
+    "Rounds/GEN3_R3_WINA_RAW_20261201.md": "1c4aa471d69663a98fc93badc7cf742bbc0f49afbb1b156f097827a07b308057"
+  },
+  "archive_sha256": "feb1f0818cb49d14b1513259e01b3ae7314b2995f6bbc86c50ddea5966e27968",
+  "window_read_allowlists": {
+    "Window_A_TrueBlind": [
+      "Discovery/BLIND_SEEDS_R4.md"
+    ],
+    "Window_B_AdmissionPrecheck": [
+      "BOOTSTRAP_L0.md",
+      "FRONTIER.md",
+      "DEAD_ENDS.md",
+      "Rounds/AUDIT_GEN3_R3_20261201.md",
+      "OUT_WINDOW_B (Gen3-R3)"
+    ],
+    "Window_C_AdmissionAudit": [
+      "BOOTSTRAP_L0.md",
+      "FRONTIER.md",
+      "DEAD_ENDS.md",
+      "THEOREMS_Gen3_R4.json",
+      "DEPENDENCIES_Gen3_R4.json",
+      "Rounds/AUDIT_GEN3_R3_20261201.md",
+      "OUT_WINDOW_A (Gen3-R4)",
+      "OUT_WINDOW_B (Gen3-R4)"
+    ],
+    "Expert_Oracle": [
+      "PAUSED_UNTIL_NEW_BRIDGE"
+    ]
+  }
+}

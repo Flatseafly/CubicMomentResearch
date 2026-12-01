@@ -1,84 +1,39 @@
-# TARGET: Exact Formal & Analytic Statements
+# 当前权威基线（2026-12-02）
 
-## 1\. Primary Formal Submission Target (`Cut5b31165d` residual `h2`)
+# CMR-D3-LV2-TARGETED-R2-20261202 / revision 9
 
-- **Platform Node**: `L-goldbach-cut-5b31165ddb202c44682a5942` (Depth 8, `takes_cuts=False`)  
-- **Parent**: `L-goldbach-cut-98e77cf508c112c342549166` (Depth 7\)  
-- **Root**: `L-goldbach-polynomial-eighth-moment-support` (Depth 0\)
+# 权威快照与三窗任务包：https\://drive.google.com/drive/folders/1iM8kvdxblb8kRKVqA6q2GsvTU5frX3o5
 
-In `Lean/Cut5b31165d.lean`, `h1` (2-vs-2 polynomial value collisions) is already closed. The remaining goal `h2` states: For every `P : Polynomial ℤ` with `P.natDegree = 3` and every `ε > 0`, there exists `C > 0` such that for all `n ≥ 2` and `A ⊆ {1,...,n}` with `|A| > n^(ε/3)`, the number of ordered 8-tuples `(f, g) ∈ A^4 × A^4` satisfying:
+# MANIFEST：https\://drive.google.com/file/d/1cDECKB4dAUR6klX9vF3vqB4gEcY7e2xt/view
 
-1. `∑ P(f i) = ∑ P(g i)`,  
-2. `|im f ∪ im g| = 8` (all 8 coordinates pairwise distinct),  
-3. `∀ i≠j, k≠l`, `f i + f j ≠ g k + g l` and `(f i)^2 + (f j)^2 ≠ (g k)^2 + (g l)^2`,  
-4. `∑ f i ≠ ∑ g i`,  
-5. `∄ t ∈ {1,...,n}, P(t) = P(f 0) + P(f 1) + P(f 2)`,  
-6. `∀ i≠j, k≠l`, `P(f i) + P(f j) ≠ P(g k) + P(g l)` (no 2-vs-2 value collision), is at most `C * n^ε * |A|^5`.
+# ZIP：https\://drive.google.com/file/d/11R1GrRaLv8sIB5raw-PrOa2ApdENKUT5/view
 
-## 2\. Unweighted Analytic Equivalence (Audit Theorem A \+ Section 10\)
+# THEOREMS：https\://drive.google.com/file/d/1rmi\_xDMS499BNdy2SUXyeWCLCki6Uhzb/view
 
-By Audit Theorem A, all 6 non-degeneracy filters and the density threshold `|A| > n^(ε/3)` can be eliminated within error `O_{P,ε}(M^ε |A|^5)`. Thus `h2` (and Depth 0\) is strictly equivalent to: \$\$\\forall P \\in \\mathbb Z\[X\]\\ (\\deg P \= 3),\\quad \\int\_0^1 \\left\|\\sum\_{x \\in A} e(\\alpha P(x))\\right\|^8 d\\alpha \\ll\_{P,\\varepsilon} M^\\varepsilon \|A\|^5 \\qquad (A \\subseteq \[1, M\]),\$\$ and equivalently to the weighted \$\\ell^{8/5} \\to L^8\$ discrete restriction bound: \$\$\\left\|\\sum\_{x=1}^M a\_x e(\\alpha P(x))\\right\|*{L^8(\\mathbb T)} \\ll*{P,\\varepsilon} M^\\varepsilon \|a\|\_{\\ell^{8/5}}.\$\$
+# DEPENDENCIES：https\://drive.google.com/file/d/1\_l7CjUuXy4DiWbYT9bHDSCooOPNSKzEL/view
 
-## 3\. Frozen-Block Subproblem (`5b31165d` Analytic Core, Rounds 1–12)
+# Atlas 第二次攻坚 Outcome C 已审计接受；实际全局收益0；D3-LV2、SFR-high 未证。Atlas 额度保护暂停（用户报告5h剩39%）；Carbon 保留。常规 Proof Mode / Blind Discovery / Lean / 历史机制冻结。
 
-Under frozen scales \$M \\asymp N^2, B\_0 \= N^{39/20}, H \= N^{503/300}, Q \\asymp N^{1/3}, m \= N^{2/3}, S \= Qm(m-1) \\asymp N^{5/3}\$, for disjoint blocks \$A \= \\bigsqcup\_{j=1}^Q A\_j \\subseteq \[B\_0, M\]\$ with \$\|A\_j\|\\le m, \\operatorname{diam}(A\_j)\\le H\$ and \$r(d)=\\sum\_j \#{(x,y)\\in A\_j^2 : x\\ne y, x^3-y^3=d}\$, prove: \$\$\\mathscr E(r) \= \|r \* r\|*2^2 \\ll*\\varepsilon M^\\varepsilon N^{5 \- \\delta\_0} \\qquad (\\exists, \\delta\_0 \> 0).\$\$ Note: Naive Cauchy–Schwarz gives \$E\_{4,X^3}(A) \\le Q^4 \\mathscr E(r) \\ll N^{19/3-\\delta\_0}\$, which does not recover \$N^5\$; the upward return to Depth 0 relies on the upstream platform DAG cuts (Depths 0–7).
+# A、B、C 一次性预研任务已准备，用户手动启动；A+B 联合消费 D3-LV2，C 是独立 OR 路径。禁止自动续轮或专家调用。
 
----
+# 调度书：https\://docs.google.com/document/d/1j1Ry3tNK35VAL\_e83qGvlD4JaZLyiwdO/edit
 
-# FRONTIER: Core Open Mathematical Obstructions (L0)
+# 以下旧版正文保留为历史记录，状态和文件指针以本段及 revision 9 ZIP 为准。
 
-## Primary Open Problem (`Depth0_h2` \$\\iff E\_{4,P}(A) \\ll\_{P,\\varepsilon} M^\\varepsilon \|A\|^5\$)
+# 
 
-By `Audit_ThmA` and `Audit_Sec10`, the formal Lean target `h2` (`Cut5b31165d.lean`) is strictly equivalent to: \$\$\\forall P \\in \\mathbb Z\[X\]\\ (\\deg P \= 3),\\quad \\int\_0^1 \\left\|\\sum\_{x \\in A} e(\\alpha P(x))\\right\|^8 d\\alpha \\ll\_{P,\\varepsilon} M^\\varepsilon \|A\|^5 \\qquad (A \\subseteq \[1, M\]),\$\$ equivalently \$\|T\_P a\|*{L^8(\\mathbb T)} \\ll*{P,\\varepsilon} M^\\varepsilon \|a\|\_{\\ell^{8/5}}\$.
+# BOOTSTRAP\_L0 — Central Dispatch Bootstrap (CMR-GEN3-R4-CLOSEOUT-20261201)
 
-### Already Closed Regimes (No Further Work Needed)
+**Authoritative Snapshot**: CMR-GEN3-R4-CLOSEOUT-20261201 (revision: 6, NO\_ADMISSION / STOP\_LOSS / FREEZE\_REGULAR\_PROOF\_MODE).  
+**Archive ZIP**: [https\://drive.google.com/file/d/1YBO5F43LsFJBhOo5SKABJkyGF8ZatklE/view?usp=drivesdk](https://drive.google.com/file/d/1YBO5F43LsFJBhOo5SKABJkyGF8ZatklE/view?usp=drivesdk) (141,158 bytes, SHA-256: 665ac26267619240c81e98cb6b90f6ba11febfee40dee1ed4acfe386df451e70)  
+**THEOREMS\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/18M5dQyaEF2bZeGw0Up3N8HN\_Vh7QE9ii/view?usp=drivesdk](https://drive.google.com/file/d/18M5dQyaEF2bZeGw0Up3N8HN_Vh7QE9ii/view?usp=drivesdk) (66 theorems)  
+**DEPENDENCIES\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/19YoxZXXMqPPXSsFpE9u3cBs9dWOKVV6M/view?usp=drivesdk](https://drive.google.com/file/d/19YoxZXXMqPPXSsFpE9u3cBs9dWOKVV6M/view?usp=drivesdk) (49 nodes, 45 edges)  
+**MANIFEST\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/1UeSCNkFzVMG2e35OUjClDurM-AgsJWeJ/view?usp=drivesdk](https://drive.google.com/file/d/1UeSCNkFzVMG2e35OUjClDurM-AgsJWeJ/view?usp=drivesdk)  
+**AUDIT\_GEN3\_R4\_20261201.md**: [https\://docs.google.com/document/d/14KYeQVRHaeWYvoA2d8J6jeSfZMf2\_TM4nrxWAJnUpr4/edit](https://docs.google.com/document/d/14KYeQVRHaeWYvoA2d8J6jeSfZMf2_TM4nrxWAJnUpr4/edit)
 
-- **Extremely sparse**: \$N \\le M^{\\varepsilon/2}\$ (from \$N^6\$).  
-- **Extremely dense**: \$N \\ge M^{1-\\varepsilon/2}\$ (from \$MN^4\$).  
-- **Small difference set**: \$\|A \- A\| \\le M^{\\varepsilon/2} N\$ (from generalized Hua bound \$M^\\varepsilon N^4 \|A \- A\|\$).  
-- **High-position short intervals**: \$A \\subseteq \[B, B+W\]\$ with \$W^2/B \= M^{o(1)}\$ (from \$\\sup\_h J\_{4,P}(A;h) \\ll M^\\varepsilon N^5\$).
+## 1\. Frozen Status
 
-### Exact Remaining Gap
-
-- **General intermediate sparsity** (critically \$N \\asymp M^{1/2}\$): unconditional baseline is \$N^6\$, target is \$N^5\$ (any fixed power saving \$N^{6-\\delta}\$ or \$M^\\varepsilon N^5\$ is open).  
-- Local rigidity tools (divisor bounds, 3-factor identities, mixed differences, BSG) each introduce a new free parameter when summed globally. What is missing is a **global mechanism coupling many local fibers simultaneously**.  
-- **Two Converged Targets (Windows A/C)**:  
-  - **(a) Cross-frequency joint repulsion on the high-amplitude Fourier level set** \$\|T\_{P,p}(a)\| \> N^{3/4}\$ (since `WindowA_FourierLevelSet` already closes \$\|T\_{P,p}(a)\| \\le N^{3/4}\$ to \$M^\\varepsilon N^5\$).  
-  - **(b) Mixed sixth-moment coupling** \$\|1\_B \* 1\_S\|\_2^2 \\ll M^\\varepsilon N^{4-\\eta}\$ exploiting that \$B \= P(A)\$ and \$S \= B \+ B\$ share the exact same underlying cubic endpoints (or bypassing the 2D horizontal-separation injectivity loss in Lai–Wu Eq. (4.27)).
-
-*(Note: For the separate frozen-block subproblem `5b31165d` \$\\mathscr E(r) \\ll M^\\varepsilon N^{5-\\delta\_0}\$, see L1 file `SUBPROBLEM_FROZEN.md`.)*
-
----
-
-# AGENTS.md — Unified AI Research Protocol
-
-## 1\. Three-Tier Context Loading (Prevent Context Bloat & Anchoring)
-
-- **L0 (Mandatory for every new window)**: `TARGET.md`, `AGENTS.md`, `FRONTIER.md` (or the single-file `BOOTSTRAP_L0.md` if GitHub browsing is limited).  
-- **L1 (Load by role/direction)**: `THEOREMS.json`, `DEPENDENCIES.json`, `DEAD_ENDS.md`, and `SUBPROBLEM_FROZEN.md` (load `SUBPROBLEM_FROZEN.md` ONLY if working on the frozen-block subproblem).  
-- **L2 (On-demand exact lookup)**: `Lean/`, `Proofs/`, `Experiments/`, `EXPONENTS.py`.
-
-## 2\. Four Independent Web-GPT Roles
-
-- **Window A (Direct Proof)**: Attack `Depth0/h2` (\$E\_{4,P}(A) \\ll M^\\varepsilon \|A\|^5\$ / \$\\ell^{8/5}\\to L^8\$) or a specific open node in `FRONTIER.md`.  
-- **Window B (Counterexamples & Extremizers)**: Try to refute `TARGET.md` or candidate intermediate lemmas via exact integer/asymptotic constructions.  
-- **Window C (External Literature)**: Deep-search 2024–2026 papers (discrete restriction, decoupling, higher differences, incidence geometry) and read internal proof lemmas; never cite `work in preparation` or self-cite our own repo as external progress.  
-- **Window D (Independent Auditor)**: Check quantifiers, constants uniformity, degenerate branches, and run `python3 EXPONENTS.py`.
-
-## 3\. Three-Gate Pre-Flight Check
-
-Before investing in local proofs:
-
-- **Gate 1 (Ideal Exponent Ledger)**: Verify ideal exponents strictly beat the target (`EXPONENTS.py`).  
-- **Gate 2 (Exact Integer Adversarial Test)**: Run Python/C++ exact integer checks (no floating-point equality; separate total energy, trivial `3L^2 - 3L`, and non-trivial residual).  
-- **Gate 3 (Structural Fidelity)**: Preserve cubic nonlinearity, non-disjointness/common-window freedom, and block-dependent anchors.
-
-## 4\. Five-Question Admission Gate (Before Merging into `THEOREMS.json`)
-
-Every candidate result starts as `status: "candidate"` and can be promoted to `"verified"` only if all 5 are answered:
-
-1. Is the mathematical proof completely valid (no hidden axioms, no circular lemmas)?  
-2. Are all constants and quantifiers uniform (`P, eps`, `A ⊆ [1, M]`)?  
-3. Does it duplicate an existing theorem in `THEOREMS.json`?  
-4. Does it actually connect to `TARGET.md` in `DEPENDENCIES.json`?  
-5. Does it yield a new global exponent gain or strictly eliminate a key obstruction?
+- Final Target (Depth0\_h2): E\_{4,P}(A) \<\<\_{P,eps} M^eps N^5 (OPEN). Stage Milestone N^{5.99} (delta \>= 0.01) on M asymp N^2 (OPEN).  
+- Global target\_exponent\_gain: 0\. Lean additions: FROZEN.  
+- Regular Proof Mode, automatic Discovery rounds, and Expert Oracle are FROZEN until a new external theorem, consumable bridge, or strict full-premise cubic integer asymptotic counterexample clears central Gate 1-3 admission.  
+- Live Mirror Warning: In Gen3-R4, the live Google Docs BLIND\_SEEDS\_R4.md diverged from the hashed archive Discovery/BLIND\_SEEDS\_R4.md (containing invalid\_seed\_claim formulas). Always use the hashed archive for authoritative seeds.

@@ -1,0 +1,36 @@
+{
+  "snapshot_id": "CMR-GEN3-R1-20261201",
+  "theorem_count": 38,
+  "dependency_nodes": 19,
+  "dependency_edges": 15,
+  "file_sha256": {
+    "AGENTS.md": "463160a4b5a573184fa0545828c68803707d1594458ffbf6316ef0b9142530b0",
+    "BOOTSTRAP_L0.md": "5faec4e48814e8a24bed14c241ed1ad5d278b79d78586ca4b6c2835e653e62c8",
+    "TARGET.md": "a0ebce9532b61b85ba284033e9528f9447d7d89ba71c73a781f8d8210112f4ad",
+    "FRONTIER.md": "b6130f600eaaf1bfcfeec19b5a96531309787f80abb62e7e98b8726bfb114611",
+    "DEAD_ENDS.md": "5432de592701641f6b53475c3a97ca2e34dcdc03998689d434022e1b0118bcd8",
+    "THEOREMS.json": "ebd63e5698faca293b8aea48d10fb16946b67e0d61c8d1467a414d4fcb5da0ac",
+    "DEPENDENCIES.json": "43a393e59cdad7371f53a41fdebcd49cdd47170fcda2632ca37300dda12a5ae7",
+    "Discovery/BLIND_SEEDS.md": "644462b9d80875f348e8123762de51083ffb12553f8861a6ec7959f249b8eabf",
+    "Discovery/GENERATION_LOG.md": "a14865c284e049e66b7f44027efffd284968bf703ed130cb63e30efdc51abdb1",
+    "Rounds/GEN2_R3_WINC_RAW_20261201.md": "adace50b0e35eb6e8900a3eb7a2cf14d689f1334284a0becb6a74ccc0befaaea"
+  },
+  "window_read_allowlists": {
+    "Window_A": [
+      "BOOTSTRAP_L0.md",
+      "DEAD_ENDS.md",
+      "Rounds/GEN2_R3_WINC_RAW_20261201.md",
+      "THEOREMS.json"
+    ],
+    "Window_B_Blind": [
+      "Discovery/BLIND_SEEDS.md"
+    ],
+    "Window_C": [
+      "BOOTSTRAP_L0.md",
+      "DEAD_ENDS.md",
+      "Rounds/GEN2_R3_WINC_RAW_20261201.md",
+      "THEOREMS.json",
+      "DEPENDENCIES.json"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "CMR-GEN3-R2-20261201",
+  "revision": 3,
+  "blind_seed_revision": "CMR-GEN3-R1-20261201",
+  "audit_report_ref": "AUDIT_GEN3_R1_20261201.md (CMR-AUDIT-GEN3-R1-20261201)",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_Gen3_R2_20261201.zip",
+    "theorems": "THEOREMS_Gen3_R2.json",
+    "dependencies": "DEPENDENCIES_Gen3_R2.json",
+    "manifest": "MANIFEST_Gen3_R2.json"
+  },
+  "theorem_count": 44,
+  "dependency_nodes": 25,
+  "dependency_edges": 20,
+  "file_sha256": {
+    "AGENTS.md": "463160a4b5a573184fa0545828c68803707d1594458ffbf6316ef0b9142530b0",
+    "BOOTSTRAP_L0.md": "d4ca78a09f04c7fd8e6bc04de35e1c8c016ba9c1b452c81cd8b2496f549f7ec8",
+    "TARGET.md": "a0ebce9532b61b85ba284033e9528f9447d7d89ba71c73a781f8d8210112f4ad",
+    "FRONTIER.md": "600bda2f90402e886269f0e2a955ba88255f39da068db1b3af3e657440e93c9f",
+    "DEAD_ENDS.md": "c8c157814c7ed0a8d29bf762d7394ecafbfa2a7039eab7f803150429b1042cf0",
+    "THEOREMS.json": "76b203d2be53735c96b05b12026fc214097a60c2e9a45f0b06aa0ecab4ef2680",
+    "DEPENDENCIES.json": "6c00fe47f23f9b7c533968f11a45ba90faee55e033f4242671a7b22362bbf12c",
+    "Discovery/HYPOTHESES.md": "3d7f0b2a6f8562b034598a6812f1a645ae67d584b29a4e3541c386ff97344854",
+    "Discovery/GENERATION_LOG.md": "47d5dca162d871162309d9d1f3a1008ff39655c0324abed3ab621c18d6c64660",
+    "Rounds/GEN3_R1_RECORDS_20261201.md": "f1d78c08ffed6e6b64d1ef82ecfe898a150cb107c30a1ea22aa76ac1ebebeb6c"
+  },
+  "window_read_allowlists": {
+    "Window_A": [
+      "BOOTSTRAP_L0.md",
+      "DEAD_ENDS.md",
+      "FRONTIER.md",
+      "OUT_WINDOW_A (Gen3-R1)",
+      "THEOREMS_Gen3_R2.json"
+    ],
+    "Window_B_ProofMode_SemiBlind": [
+      "BOOTSTRAP_L0.md",
+      "DEAD_ENDS.md",
+      "FRONTIER.md",
+      "OUT_WINDOW_B (Gen3-R1)",
+      "Discovery/HYPOTHESES.md",
+      "THEOREMS_Gen3_R2.json"
+    ],
+    "Window_C": [
+      "BOOTSTRAP_L0.md",
+      "DEAD_ENDS.md",
+      "FRONTIER.md",
+      "OUT_WINDOW_A (Gen3-R1)",
+      "OUT_WINDOW_B (Gen3-R1)",
+      "THEOREMS_Gen3_R2.json",
+      "DEPENDENCIES_Gen3_R2.json"
+    ]
+  }
+}

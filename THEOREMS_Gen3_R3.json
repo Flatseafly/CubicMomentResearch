@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "Audit_ThmA",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "E_{4,P}(A) = |V_P(A;M)| + O_{P,eps}(M^eps N^5)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "Audit_ThmB",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "sup_h J_{s,P}(A;h) << M^eps N^{2s-3}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "Audit_Sec10",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "Depth0 <-> ||T_P a||_{L^8} << M^eps ||a||_{l^{8/5}}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T24",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales"
+    ],
+    "conclusion": "E(r) << M^eps N^{5-delta} <-> T_ne(r_*) << M^eps N^{10/3-eta}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T38",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "Reiher_Schoen_2024"
+    ],
+    "conclusion": "E(r)>=N^{5-delta} -> |kC-kC| << SN^{8k*delta+o(1)}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T39_T40",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "coprime(a,b)"
+    ],
+    "conclusion": "E(r) << M^eps (N^4 + S^2 |H_{a,b}|)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T42_T44",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.000667,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "common_window_H",
+      "template_size << N^{1079/1200}"
+    ],
+    "conclusion": "E(r) << M^eps N^{5-1/1500}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T46_T50",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.01,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "Eisenstein_Z[omega]"
+    ],
+    "conclusion": "Strips gcd(x,y)>=N^{28/75}, gcd(|h_i|,|d_j|)>=N^{3/100}, rad(gcd(|d_i|,|d_j|))>=N^{221/300} (N^{9/100} in common window) to N^{5-1/100+eps}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "Orth_ThmA_B4",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.441111,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "B0<=x,y<=M",
+      "0<|x-y|<=H"
+    ],
+    "conclusion": "Strips all |d_i +- d_j| <= N^{19/6} to N^{5-397/900+eps}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "Orth_ThmD",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.01,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "P={2H<=p<=4H, p=2 mod 3}"
+    ],
+    "conclusion": "0 <= avg_p E_p(r) - E(r) << N^{5-1/100} log N",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T53_T59",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "T38_high_energy"
+    ],
+    "conclusion": "Forces >= N^{47/100-o(1)} fiber on product-dominated Markoff surface with 3 squarefree kernels > N^{9/20}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "T60",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "common_window_H",
+      "T38_high_energy"
+    ],
+    "conclusion": "A_2(r_3) << M^eps N^{263/300+o(1)}; Markoff threshold reduced to N^{19/75}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "Lean_Toolkits_v2",
+    "status": "lean_verified",
+    "track": "Lean_4.36.0",
+    "generation": "Infra",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Lean/",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "Mathlib"
+    ],
+    "conclusion": "9 zero-sorry modules (FourDistinctBlockSpectrum, CubicChordFiniteDiff, RatioChordAndGcdBudget, DivisorBounds, etc.)",
+    "lean_verified": true,
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available"
+  },
+  {
+    "id": "WindowA_LargePrimeEquiv",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "deg(P)=3",
+      "P_R={R<=p<=2R, p=2 mod 3}",
+      "R=N^3"
+    ],
+    "conclusion": "avg_{p in P_R} (1/p) sum_{a!=0} |T_{P,p}(a)|^8 = E_{4,P}(A) + O_P(N^5 log N)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "WindowA_FourierLevelSet",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": [
+      "deg(P)=3",
+      "4th_moment << M^eps N^5"
+    ],
+    "conclusion": "(1/p) sum_{|T_{P,p}(a)|<=N^{3/4}} |T_{P,p}(a)|^8 <<_{P,eps} M^eps N^5; remaining Fourier gap isolated to |T_{P,p}(a)| > N^{3/4}",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "WindowB_AffineSpectralWindow",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen2",
+    "local_exponent_gain": 0.0025,
+    "target_exponent_gain": 0,
+    "proof_location": "Proofs/INDEX.md (legacy summary; raw proof pending recovery)",
+    "report_version": "pre-Gen3-baseline",
+    "dependencies": [],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": [
+      "P={2H<=p<=4H, p=2 mod 3}",
+      "1<=u<=N^C",
+      "c_p in F_p",
+      "1<=R<=N^{1/100}"
+    ],
+    "conclusion": "(1/(K*R)) sum_{p nmid u} sum_{a in W_p(u,c_p;R)} hat{r}_p(a) <<_{eps,C} M^eps S R^{-1/4} (saves 1/400 at R=N^{1/100}, net margin 0.0014)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "raw_proof_pending_recovery"
+  },
+  {
+    "id": "WinA_R1_DSJCReduction",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-1",
+    "report_version": "Gen2-R1",
+    "dependencies": [
+      "WindowA_LargePrimeEquiv",
+      "WindowA_FourierLevelSet"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "DSJC signed bilinear reduction on high-spectrum level sets",
+    "conclusion": "Reduces high-spectrum heavy-light bound to R_{high,light} via signed Jacobi-cubic kernel",
+    "lean_verified": false,
+    "claim_type": "conditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinB_R1_Dual6thRepeatedPrimeStrip",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.0038,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-1",
+    "report_version": "Gen2-R1",
+    "dependencies": [
+      "T46_T50",
+      "Orth_ThmD"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Repeated-prime dual 6th-moment strip",
+    "conclusion": "Local strip saving 19/5000 = 0.0038; no certified upward return to Depth0_h2",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinB_R1_WideAffineSpectralWindow",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.0089,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-1",
+    "report_version": "Gen2-R1",
+    "dependencies": [
+      "WindowB_AffineSpectralWindow"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Wide affine spectral window R <= N^(87/200)",
+    "conclusion": "Local margin 0.0089 on affine spectral strip; no global exponent gain",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinC_R1_LuckyPairsRankGap",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-1",
+    "report_version": "Gen2-R1",
+    "dependencies": [
+      "Audit_ThmA"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Ordered difference pairs in A x A",
+    "conclusion": "E_4 << M^eps (N^4 L^(3/4) + N^(9/2) L^(1/2) + N^(17/3)); breaking N^6 needs L << N^(8/3-eta)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R2_DegenerateRecoveryStrip",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Degenerate DSJC frequency pairs",
+    "conclusion": "Isolates and bounds degenerate recovery strip locally",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R2_HeavyFiberStrip",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Heavy fiber pairs in DSJC",
+    "conclusion": "Locally strips heavy fibers without closing cross-parameter signed cancellation",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R2_ReducedDenominatorStrip",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Reduced denominator regime in DSJC",
+    "conclusion": "Locally strips reduced-denominator contribution",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R2_AbsoluteGaussBarrier",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Termwise absolute value of DSJC cubic Gauss sums",
+    "conclusion": "Proves Omega(N^4 / log N) lower barrier for termwise absolute DSJC (permanently archived)",
+    "lean_verified": false,
+    "claim_type": "obstruction",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinB_R2_SixPhaseActualChordStrip",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.0079,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "T53_T59",
+      "T60"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Six-phase actual chord strip on frozen block",
+    "conclusion": "Local C_6 improvement 0.0079 (global C_6 gap remains ~1.665 vs 6.1034 threshold)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinB_R2_SixPrimeSmallPrimitiveNumeratorStrip",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.0037,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-2",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinB_R2_SixPhaseActualChordStrip"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Small primitive numerator strip in 6-prime model",
+    "conclusion": "Local C_6 kernel bound N^(6.0997) with 37/10000 margin below 6.1034",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R3_PolynomialChordEnergy",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinC_R1_LuckyPairsRankGap"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Shared integer polynomial parametrization (X(t_i), Y(t_i)) of degree <= D",
+    "conclusion": "E(v) <<_{D,C,eps} M^eps s^2 on polynomial chord pieces",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R3_NoncontiguousCurveBudget",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0.0625,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinA_R3_PolynomialChordEnergy",
+      "WinC_R1_LuckyPairsRankGap"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Noncontiguous bounded-degree curve decomposition of h-fibers",
+    "conclusion": "E(w_h) << M^eps (B_h + r_h^(3/4))^4; conditional L << N^(31/12) => E_4 << N^(95/16) (unconditional open)",
+    "lean_verified": false,
+    "claim_type": "conditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R3_ModularGraphCoverBarrier",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinA_R3_NoncontiguousCurveBudget"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "x_i = (2p+1)i+1, y_i = (2p+1)i+2+(i^(d+1) mod p)",
+    "conclusion": "Any nonzero degree <= d algebraic curve hits <= d(d+1) selected h=1 edges; refutes universal bounded-degree curve cover (K_eff^poly >>_D N)",
+    "lean_verified": false,
+    "claim_type": "obstruction",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "B_R3_ActualLongChordStrip",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.183333,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinB_R2_SixPrimeSmallPrimitiveNumeratorStrip"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Short chords |d| <= V ~ N^(263/60) on frozen block",
+    "conclusion": "Total <= N^(89/60), saving 11/60 below N^(5/3)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "B_R3_EisensteinEndpointGramRepulsion",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0.010367,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "B_R3_ActualLongChordStrip"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Eisenstein divisor bound #{e: sigma_e | k} << M^eps & Gram off-diagonal << M^eps/s",
+    "conclusion": "Positive Fejer kernel bounds K_long << N^(6.0997) and K_sigma << N^(6.093033) (margin 311/30000)",
+    "lean_verified": false,
+    "claim_type": "unconditional",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "B_R3_CombTransferObstruction",
+    "status": "math_audited",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Drive OUT_WINDOW_A/B/C (immutable summary in Rounds/GEN2_R1_R3_SUMMARY_20261201.md)#round-3",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "B_R3_EisensteinEndpointGramRepulsion"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Comb kernel F_R(ut) = sum_{j=0}^{u-1} F_{Ru}(t - j/u) for u > V",
+    "conclusion": "Transfer from high spectrum to K_long/K_sigma incurs cost u >= N^(263/60), giving T^3 u >> N^(9.443) >> N^(6.1034); no transfer",
+    "lean_verified": false,
+    "claim_type": "obstruction",
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinC_R3_OrderPreservingPartitionBarrier",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Rounds/GEN2_R3_WINC_RAW_20261201.md",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinC_R1_LuckyPairsRankGap"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "g_i = k - ((i-1) mod k) on N = k^2",
+    "conclusion": "Any order-preserving monotone or 2-monotone partition requires Omega(N^(1/2)) pieces, exceeding Suk-Zeng N^(1/9) and N^(2/15) budgets",
+    "lean_verified": false,
+    "claim_type": "obstruction",
+    "evidence_status": "full_proof_available"
+  },
+  {
+    "id": "WinC_R3_QuarticPrimeKernelStrip",
+    "status": "math_audited",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "Rounds/GEN2_R3_WINC_RAW_20261201.md",
+    "report_version": "Gen2-R3",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Zihao Liu (2026) Thm 1 4-prime amplification on |S(s)| >= K N^(-sigma), sigma < 1/4",
+    "conclusion": "|E_sigma| << N^(8*sigma+eps), reducing nonnegative DSJC to sum_{s in E_sigma} W_s (s=1 gives W_square). WARNING: Does NOT apply to signed Fourier remainder R_{high,light}.",
+    "lean_verified": false,
+    "claim_type": "conditional",
+    "evidence_status": "full_proof_available"
+  },
+  {
+    "id": "B_TruncatedChordDivisibility",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "SESSION_SYNC_20261201.md (Gen2-R1 Window B Drive log)",
+    "report_version": "Gen2-R1",
+    "dependencies": [
+      "T46_T50"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Truncated chord divisibility on frozen block",
+    "conclusion": "Local divisibility strip on frozen block; no upward return to Depth0_h2",
+    "lean_verified": false,
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_R2_FixedQ_GaussPool",
+    "status": "math_audited",
+    "claim_type": "conditional",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_A (Gen2-R2 Drive log; superseded by WinC_R2_DSJCFixedQJacobiBarrier)",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinA_R1_DSJCReduction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Fixed-q cubic Gauss sum pool in DSJC",
+    "conclusion": "Blocked for q >= N (archived with WinC_R2_DSJCFixedQJacobiBarrier)",
+    "lean_verified": false,
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "B_ActualChordAveragedSquareWindow",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "track": "Frozen_5b31165d",
+    "generation": "Gen1",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen2-R2 Drive log)",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WindowB_AffineSpectralWindow"
+    ],
+    "scale_regime": "Frozen_5b31165d",
+    "assumptions": "Actual-chord averaged square window on frozen block",
+    "conclusion": "Local square-window estimate; no global exponent gain",
+    "lean_verified": false,
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinC_R2_ChordDiversityBudget",
+    "status": "math_audited",
+    "claim_type": "counterexample",
+    "track": "Depth0_h2",
+    "generation": "Gen2",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen2-R2 Drive log)",
+    "report_version": "Gen2-R2",
+    "dependencies": [
+      "WinC_R1_LuckyPairsRankGap"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Low chord-diversity & monotone piecewise Lucky Pairs hypotheses",
+    "conclusion": "Refuted by explicit integer and alternating-step counterexamples",
+    "lean_verified": false,
+    "evidence_status": "summary_only"
+  },
+  {
+    "id": "WinA_G3R1_TranslatedRationalArcStrip",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "A3_RationalArcDivisorLocalization",
+    "local_exponent_gain": 0.05,
+    "budget_margin": 0.05,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_A (Gen3-R1 §1-4; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "Audit_ThmA"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Full prime pool p in [N^3, 2N^3], p = 2 mod 3; common shift c; U=N^(1/2), Q=N^(49/20)",
+    "conclusion": "mu(1_B 1_{|T|>N^(3/4)} |T|^8) << M^eps N^(119/20); uncovered tail |T|>N^(79/80) remains O(N^6). Gate 2: numerical_sanity_check only.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinB_G3R1_CubicAPCapacity",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B1_CubicAPCapacity",
+    "blind_isolation_self_reported": true,
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen3-R1 §1-3; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "Audit_ThmA"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Fixed cubic P in Z[X], finite AP I of length L",
+    "conclusion": "#{x in [1,M]: P(x) in I} <<_{P,eps} M^eps L^(1/3); BSG inverse reduction to Hypothesis H1 (|3P(X)| >> M^-eps n^(2+eta)).",
+    "lean_verified": false
+  },
+  {
+    "id": "WinB_G3R1_ThirdDiffModCubeSieve",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "blind_isolation_self_reported": true,
+    "local_exponent_gain": 0.125,
+    "budget_margin": "1/8 on balanced 2D GAP (q~N^2); 5/96 for q<=N^(9/4)",
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen3-R1 §5-7; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "Audit_ThmA"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "X subset of [1,M] in interval of length <= T, q >= 1 arbitrary, R subset Z/qZ containing P(X) mod q, B = |4R-4R|",
+    "conclusion": "n^8 <<_{P,eps} T^7 + M^eps B(T^8/q + T^5); yields |X| << M^eps N^(7/8) on balanced 2D GAPs. Conditional bridge H2 unproved.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinC_G3R1_SquareRowLower",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "DSJC_SquareKernelAudit",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen3-R1 §2; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "WinC_R3_QuarticPrimeKernelStrip"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Nonnegative discriminant weights w(D) in original DSJC",
+    "conclusion": "DSJC >= W_1 - O_P(W/K) where W_1 = W_square; proves W_1 cannot be bypassed by cross-prime sign cancellation in nonnegative DSJC.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinC_G3R1_MatchedPairSquareStrip",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "DSJC_SquareKernelAudit",
+    "local_exponent_gain": 2,
+    "budget_margin": "2 vs crude N^4 mass on matched-q stratum only",
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen3-R1 §3; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "WinC_G3R1_SquareRowLower"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "W_1 restricted to matched positive-side q = x_i + x_j",
+    "conclusion": "W_match <<_{P,eps} M^eps N^2 via 3q(t^2-h^2) = 4(F(x_k)-F(y)).",
+    "lean_verified": false
+  },
+  {
+    "id": "WinC_G3R1_MellinSL2Barrier",
+    "status": "candidate",
+    "claim_type": "obstruction",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "DSJC_SquareKernelAudit",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen3-R1 §4-6; archived in Rounds/GEN3_R1_RECORDS_20261201.md)",
+    "report_version": "Gen3-R1",
+    "dependencies": [
+      "WinC_G3R1_SquareRowLower"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Blomer-Pascadi (2026) Thm 1.1 normalized Kloosterman bilinear operator at c = p p' ~ N^2",
+    "conclusion": "Direct Mellin expansion forces l^1 cost N^(1+o(1)); rank-one short-box test forces universal normalized loss lambda >= 1/16 - o(1), failing BP < 1/16 budget. Does not refute all SL_2 approaches.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinB_G3R2_DifferenceSupportCubeSieve",
+    "status": "math_audited",
+    "claim_type": "unconditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "local_exponent_gain": 0.017857,
+    "budget_margin": "8-to-6/7 on balanced 2D GAP; modulus-free n^8 << d^4[n^3 + M^eps n |4P(X)-4P(X)|]. Note: WinC_G3R2_CubeBasepointRefinement merged as weaker corollary.",
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen3-R2 §1; archived in Rounds/GEN3_R2_RECORDS_20261201.md)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinB_G3R1_ThirdDiffModCubeSieve"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "X subset [1,M], n=|X|, d=|X-X|, T=diam(X)+1, R superset P(X) mod q, B=|4R-4R|",
+    "conclusion": "n^8 <<_{P,eps} d^4[n^3 + M^eps n B(1+T^3/q)]; modulus-free n^8 << d^4[n^3 + M^eps n |4P(X)-4P(X)|].",
+    "lean_verified": false
+  },
+  {
+    "id": "WinB_G3R2_CoupledGraphExtraction",
+    "status": "math_audited",
+    "claim_type": "conditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen3-R2 §2-3; archived in Discovery/EXPERT_BRIEF_GEN3_R3.md §3)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinB_G3R2_DifferenceSupportCubeSieve"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Explicit high-energy counter-hypothesis E_{4,P}(A) >= N^(6-delta), M ~ N^2; alpha, lambda in (0,1] with alpha*lambda >= N^(-delta-o(1))",
+    "conclusion": "Extracts S subset D (|S|>>alpha*m, |S-S|<<alpha^-1*lambda^-4*m, |2S-2S|<<alpha^-7*lambda^-16*m, |4S-4S|<<alpha^-15*lambda^-32*m) and >>alpha*m/N real fibers X_x with |X_x|>>alpha*m/N, P(X_x) subset P(x)-S, |X_x-X_x| >= N^((5-32*delta)/4 - o(1)).",
+    "lean_verified": false
+  },
+  {
+    "id": "WinB_G3R2_SecondDiffFiberDispersion",
+    "status": "math_audited",
+    "claim_type": "conditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_B (Gen3-R2 §4; archived in Discovery/EXPERT_BRIEF_GEN3_R3.md §4)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinB_G3R2_CoupledGraphExtraction"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Real integer X subset [1,M]; second difference Delta_h Delta_k P(x) = hk(6ax+3a(h+k)+2b) coupled with alpha, lambda extraction",
+    "conclusion": "E_add(X) <<_{P,eps} |X|^2 + M^eps |2P(X)-2P(X)|; coupled with B2-R2-2 forces |X_x-X_x| >= N^(2-16*delta-o(1)) (= N^(1.84-o(1)) at delta=0.01).",
+    "lean_verified": false
+  },
+  {
+    "id": "WinC_G3R2_H2Incompatibility",
+    "status": "math_audited",
+    "claim_type": "obstruction",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen3-R2 §4; archived in Rounds/GEN3_R2_RECORDS_20261201.md)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinB_G3R1_ThirdDiffModCubeSieve"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "n >= N^0.95, T <= N^1.02, q >= N^1.98",
+    "conclusion": "B2 forces B >> M^-eps N^1.49, incompatible with H2's B <= N^1.02. Does NOT refute H2 logical implication from E_4 >= N^(6-delta).",
+    "lean_verified": false
+  },
+  {
+    "id": "WinC_G3R2_PrimitiveModCompressionSpanBarrier",
+    "status": "math_audited",
+    "claim_type": "counterexample",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "B2_CubicCubeModularProductSieve",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_C (Gen3-R2 §5; archived in Rounds/GEN3_R2_RECORDS_20261201.md)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinB_G3R1_ThirdDiffModCubeSieve"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "A_N = {1+Ni: 0<=i<=N-2} union {2}, q=N^2, P=X^3",
+    "conclusion": "Refutes modular-compression-to-short-interval strengthening (gcd=1, B<=9N, E4^(q)>=N^7, yet |A_N intersect I|<=N^0.02+2). Not a counterexample to original E_{4,P}.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinA_G3R2_DilatedCubicPeakCoverBarrier",
+    "status": "math_audited",
+    "claim_type": "counterexample",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "A3_RationalArcDivisorLocalization",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_A (Gen3-R2 §2-3; archived in Rounds/GEN3_R2_RECORDS_20261201.md)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinA_G3R1_TranslatedRationalArcStrip"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "A_N = N[1,N], P(X)=X^3, N prime",
+    "conclusion": "Refutes pointwise high-spectrum thin-arc cover (misses 1-o(1) of S_N). Uncovered mass is only Theta(N^5), so does NOT refute weighted N^5.99 target.",
+    "lean_verified": false
+  },
+  {
+    "id": "WinA_G3R2_WeightedConcentrationEquivalence",
+    "status": "math_audited",
+    "claim_type": "conditional",
+    "evidence_status": "full_proof_available",
+    "track": "Depth0_h2",
+    "generation": "Gen3",
+    "mechanism_id": "A3_RationalArcDivisorLocalization",
+    "local_exponent_gain": 0,
+    "target_exponent_gain": 0,
+    "proof_location": "OUT_WINDOW_A (Gen3-R2 §1; archived in Rounds/GEN3_R2_RECORDS_20261201.md)",
+    "report_version": "Gen3-R2",
+    "dependencies": [
+      "WinA_G3R1_TranslatedRationalArcStrip"
+    ],
+    "scale_regime": "Full_critical_sparsity",
+    "assumptions": "Conditional on WinA_G3R1_TranslatedRationalArcStrip",
+    "conclusion": "Weighted uncovered tail Tail(C) << M^eps N^5.99 is strictly equivalent to E_{4,P}(A) << M^eps N^5.99.",
+    "lean_verified": false
+  }
+]

@@ -1,49 +1,47 @@
-# **CubicMomentResearch 云盘协同调度中心 (DISPATCH\_HUB)**
+# **当前调度入口（2026-12-02）**
 
-# **1\. 概述与核心定位**
+# **CMR-D3-LV2-TARGETED-R2-20261202 / revision 9**
 
-本文档为 **CubicMomentResearch** 项目的分布式并发协同调度中心（DISPATCH\_HUB）。控制中心通过标准化读写协议、严格的审计准入机制以及多窗口并行推理架构，保障三阶矩与加性组合学前沿突破的高效推进与代数验证。
+# **权威快照与三窗任务包：https\://drive.google.com/drive/folders/1iM8kvdxblb8kRKVqA6q2GsvTU5frX3o5**
 
----
+# **MANIFEST：https\://drive.google.com/file/d/1cDECKB4dAUR6klX9vF3vqB4gEcY7e2xt/view**
 
-# **2\. 固定读写协议 (Read/Write Protocols)**
+# **ZIP：https\://drive.google.com/file/d/11R1GrRaLv8sIB5raw-PrOa2ApdENKUT5/view**
 
-为确保多窗口并发协同过程中的数据一致性与可追溯性，所有参研窗口与审计系统必须严格遵守以下读写与交互规范：
+# **THEOREMS：https\://drive.google.com/file/d/1rmi\_xDMS499BNdy2SUXyeWCLCki6Uhzb/view**
 
-## **2.1 云盘基础设施**
+# **DEPENDENCIES：https\://drive.google.com/file/d/1\_l7CjUuXy4DiWbYT9bHDSCooOPNSKzEL/view**
 
-* **云盘主文件夹**: [CubicMomentResearch](https://drive.google.com/drive/folders/1EccXT1r01-lHxccsKYZq6U8eMgradkU4)
+# **Atlas 第二次攻坚 Outcome C 已审计接受；实际全局收益0；D3-LV2、SFR-high 未证。Atlas 额度保护暂停（用户报告5h剩39%）；Carbon 保留。常规 Proof Mode / Blind Discovery / Lean / 历史机制冻结。**
 
-## **2.2 文件分级读取规范**
+# **A、B、C 一次性预研任务已准备，用户手动启动；A+B 联合消费 D3-LV2，C 是独立 OR 路径。禁止自动续轮或专家调用。**
 
-* **L0 级（全局必读文件）**: 所有窗口在初始化或新一轮迭代开始时，必须完整读取并加载：  
-  * `BOOTSTRAP_L0.md`  
-  * `DEAD_ENDS.md`  
-  * `SESSION_SYNC_20261201.md`  
-* **L1 级（条件按需文件）**: 根据各自特定分配的逻辑轨道按需加载：  
-  * `SUBPROBLEM_FROZEN.md`（**仅限 Window B 读取**）  
-  * `THEOREMS.json`  
-  * `DEPENDENCIES.json`
+# **调度书：https\://docs.google.com/document/d/1j1Ry3tNK35VAL\_e83qGvlD4JaZLyiwdO/edit**
 
-## **2.3 窗口输出覆盖规则**
+# **以下旧版正文保留为历史记录，状态和文件指针以本段及 revision 9 ZIP 为准。**
 
-* **物理写入要求**: 每个窗口在完成本轮研究推演后，须将包含**完整证明推导、计算代码及真实 `stdout` 输出**的报告直接写入并覆盖或追加至对应的专属 Google Doc 输出文档中，并显式标注当前**轮次 (Round)** 与\*\* ISO 时间戳\*\*。  
-* **交互框回复限制**: 完成文档写入后，参研窗口在终端/聊天框中**仅允许回复一句简短的完成状态通知**（例如："*Round 1 Task Executed. Output synced to OUT\_WINDOW\_A.*"），严禁在对话框中粘贴长篇报告。
+# 
 
-## **2.4 审计与状态更新流程**
+# **DISPATCH\_HUB — Central Maintenance & Dispatch (CMR-GEN3-R4-CLOSEOUT-20261201)**
 
-1. **自动读取**: 中央审计单元（Gemini）定期检索并读取 `OUT_WINDOW_A`、`OUT_WINDOW_B` 与 `OUT_WINDOW_C` 的最新写入内容。  
-2. **严格核验**: 执行"五问准入法则"（Five-Question Gateway Criterion）并调用 SymPy 进行代数及交叉项符号核验。  
-3. **状态同步**: 审计通过后，由 Gemini 负责同步更新云盘核心数据库文件，并重新生成 `DISPATCH_HUB` 的下一轮任务分配表。  
-4. **用户职责**: 用户仅需在各窗口之间下达发令指示，不承担具体的推演与手动同步工作。
+**Snapshot ID**: CMR-GEN3-R4-CLOSEOUT-20261201 \| **Revision**: 6 \| **Status**: NO\_ADMISSION / STOP\_LOSS / FREEZE\_REGULAR\_PROOF\_MODE  
+**Global target\_exponent\_gain**: 0 (N^5.99 and N^5 remain OPEN; Lean additions FROZEN)
 
----
+## **1\. Authoritative Closeout Files (Revision 6\)**
 
-# **3\. 当前轮次状态表 (Round 2 — 2026-12-01 16:18 CST)**
+* **Archive ZIP**: [https\://drive.google.com/file/d/1YBO5F43LsFJBhOo5SKABJkyGF8ZatklE/view?usp=drivesdk](https://drive.google.com/file/d/1YBO5F43LsFJBhOo5SKABJkyGF8ZatklE/view?usp=drivesdk) (141,158 bytes, SHA-256: 665ac26267619240c81e98cb6b90f6ba11febfee40dee1ed4acfe386df451e70)  
+* **THEOREMS\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/18M5dQyaEF2bZeGw0Up3N8HN\_Vh7QE9ii/view?usp=drivesdk](https://drive.google.com/file/d/18M5dQyaEF2bZeGw0Up3N8HN_Vh7QE9ii/view?usp=drivesdk) (66 theorems)  
+* **DEPENDENCIES\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/19YoxZXXMqPPXSsFpE9u3cBs9dWOKVV6M/view?usp=drivesdk](https://drive.google.com/file/d/19YoxZXXMqPPXSsFpE9u3cBs9dWOKVV6M/view?usp=drivesdk) (49 nodes, 45 edges)  
+* **MANIFEST\_Gen3\_R4\_CLOSEOUT.json**: [https\://drive.google.com/file/d/1UeSCNkFzVMG2e35OUjClDurM-AgsJWeJ/view?usp=drivesdk](https://drive.google.com/file/d/1UeSCNkFzVMG2e35OUjClDurM-AgsJWeJ/view?usp=drivesdk)  
+* **AUDIT\_GEN3\_R4\_20261201.md**: [https\://docs.google.com/document/d/14KYeQVRHaeWYvoA2d8J6jeSfZMf2\_TM4nrxWAJnUpr4/edit](https://docs.google.com/document/d/14KYeQVRHaeWYvoA2d8J6jeSfZMf2_TM4nrxWAJnUpr4/edit)  
+* **BOOTSTRAP\_L0.md (Window B & C ONLY)**: [https\://docs.google.com/document/d/1siWA7\_99MHdIR7QOhVlJIyRFcU98BqSZsO79suJjwDA/edit](https://docs.google.com/document/d/1siWA7_99MHdIR7QOhVlJIyRFcU98BqSZsO79suJjwDA/edit)  
+* **FRONTIER.md**: [https\://docs.google.com/document/d/1T53zTPslNTYwWqzdPnJFCmRzGkDeIsU\_8SGSZLThYs4/edit](https://docs.google.com/document/d/1T53zTPslNTYwWqzdPnJFCmRzGkDeIsU_8SGSZLThYs4/edit)  
+* **DEAD\_ENDS.md**: [https\://docs.google.com/document/d/1-K\_p4tEUjA4fCaOHI-TRPEUTTx0w7JMm39gcB\_qqj9g/edit](https://docs.google.com/document/d/1-K_p4tEUjA4fCaOHI-TRPEUTTx0w7JMm39gcB_qqj9g/edit)  
+* **SESSION\_SYNC\_20261201.md**: [https\://docs.google.com/document/d/1j7OZQMR4gdXF2bWi1lI1ulxN7eb3movnEwe2ReDQjEQ/edit](https://docs.google.com/document/d/1j7OZQMR4gdXF2bWi1lI1ulxN7eb3movnEwe2ReDQjEQ/edit)
 
-| 窗口标识 | 配置与模式 | 状态 | 专属输出文档 (Output Doc) | 核心任务与算子指标 (Assigned Task & Targets) |
-| :---- | :---- | :---- | :---- | :---- |
-| **Window A** | **Track A 主攻**• Deep Research: 关闭• Model: Pro / Thinking | `READY` | [OUT\_WINDOW\_A](https://docs.google.com/document/d/1_dh6_XTnh6u6xuceQtyykQ2Oc3vrIvYD3WJH-Dfn_6U/edit) (overwrite with Round 2 report) | **上下文加载**: 读取 BOOTSTRAP\_L0.md, DEAD\_ENDS.md, SESSION\_SYNC\_20261201.md。**检索/推导限制**: 禁止重复 W\_2 普通大筛。**执行路径 (二选一推到底并过门 1-3)**: 1\. 攻克有符号 DSJC 接口 (1/\[K(K-1)\]) sum\_{p \!= p'} sum\_{z, (q,pp')=1} chi\_{pp'}(3q) chi\_{pp'}(4d \- q^3 \- 4\*kappa\*q) \<\< M^eps N^{4-eta}（检验能否利用 Weil / Kloosterman / 二次特征双和抵消）；2. 攻克 WinC\_LuckyPairs\_RankGap 目标 L \= sup\_{h \!= 0} \|\|w\_h \* w\_h\|\|\_2^2 \<\< M^eps N^{8/3 \- eta}（固定序号跨度 a\_{i+h}^3 \- a\_i^3 的差分能量）。 |
-| **Window B** | **Track B 主攻**• Deep Research: 关闭• Model: Pro / Thinking | `READY` | [OUT\_WINDOW\_B](https://docs.google.com/document/d/1-x6zj5PiWu2IxKKPUhuzLesO_dA5CuFqOY71ZU03YWQ/edit) (overwrite with Round 2 report) | **上下文加载**: 读取 BOOTSTRAP\_L0.md, SUBPROBLEM\_FROZEN.md, DEAD\_ENDS.md, SESSION\_SYNC\_20261201.md。**推导限制**: 禁止重复 D\_box 等标量松弛。**执行路径 (过门 1-3)**: 直攻唯一收束靶心 C\_6^{cubic}(Omega) \<\< M^eps N^{6.1034 \- eta} (eta \> 0)，或利用大平方自由核 (\> N^{9/20}) 乘积主导 Markoff 曲面计数 U\_t^{prim}(v) \<\< M^eps N^{19/75 \- eta} (共同窗) / N^{97/300 \- eta} (一般)。必须同时把同块真实整数端点 x,y in A\_j 塞进 6-prime 近共振估计。 |
-| **Window C** | **外部文献精读**• Deep Research: 开启 | `READY` | [OUT\_WINDOW\_C](https://docs.google.com/document/d/1977OHPycqP2XWdkHJZJWjetSbXqDTqaT24Z-mOcCjgU/edit) (overwrite with Round 2 report) | **上下文加载**: 读取 BOOTSTRAP\_L0.md, DEAD\_ENDS.md, SESSION\_SYNC\_20261201.md。**检索负向限制**: 禁止检索自有仓库与重复 Shkredov 2018。**检索域与目标**: 专门检索 2021-2026 年多语种论文与外部代码库中：(1) 能否控制固定序号跨度差分能量 sup\_{h \!= 0} \|\|w\_h \* w\_h\|\|\_2^2 \<\< N^{8/3 \- eta}（不假设整列凸性，利用三次函数 a\_{i+h}^3 \- a\_i^3 的二阶/三阶差商或局部单调段）；(2) 多素数二次特征和 / DSJC 型判别式 Legendre 符号联合抵消工具。**硬性要求**: 每条必须过门 1 指数核算。 |
+## **2\. Freeze & Stop-Loss Directive**
 
+* Do NOT launch Gen3-R5 as a regular Proof Mode, Discovery, or Expert Oracle round.  
+* All windows (A/B/C) and Expert Oracle are FROZEN (0% automatic budget).  
+* Standby Leaves retained ONLY for hard-threshold central admission of genuinely new inputs: Leaf O (OracleCommonY\_H / H\*), Leaf J (JointOverlapReturn), Leaf L (LMCRC\_Hypothesis\_R3\_C), Leaf T (TTCN-H1).  
+* Restart requires a complete auditable proof delivering a net positive global exponent saving on Depth0\_h2 / N^5.99 (or a strict full-premise cubic integer asymptotic counterexample) cleared through Gate 1-3 first.

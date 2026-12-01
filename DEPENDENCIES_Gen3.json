@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    "Depth0_h2",
+    "Unweighted_E4P",
+    "Weighted_L8_l85",
+    "Frozen_5b31165d",
+    "T24",
+    "T38",
+    "T46_T50",
+    "Orth_ThmA_B4",
+    "Orth_ThmD",
+    "T53_T60",
+    {
+      "id": "DSJC_Signed_Reduction",
+      "track": "Depth0_h2",
+      "status": "open_gen3_active"
+    },
+    {
+      "id": "WinC_R3_QuarticPrimeKernelStrip",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "LuckyPairs_RankGap",
+      "track": "Depth0_h2",
+      "status": "paused_gen2"
+    },
+    {
+      "id": "WinA_R3_ModularGraphCoverBarrier",
+      "track": "Depth0_h2",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "WinC_R3_OrderPreservingPartitionBarrier",
+      "track": "Depth0_h2",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "C6_Cubic_Frozen",
+      "track": "Frozen_5b31165d",
+      "status": "paused_gen1"
+    },
+    {
+      "id": "B_R3_CombTransferObstruction",
+      "track": "Frozen_5b31165d",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "Direct_High_Spectrum_Repulsion",
+      "track": "Depth0_h2",
+      "status": "open_gen3_active"
+    },
+    {
+      "id": "Blind_Discovery_Gen3",
+      "track": "Depth0_h2",
+      "status": "open_gen3_active"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Unweighted_E4P",
+      "to": "Depth0_h2",
+      "via": "Audit_ThmA",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Weighted_L8_l85",
+      "to": "Unweighted_E4P",
+      "via": "Audit_Sec10",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T24",
+      "to": "Frozen_5b31165d",
+      "via": "equiv",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T38",
+      "to": "Frozen_5b31165d",
+      "via": "contradiction",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T46_T50",
+      "to": "Frozen_5b31165d",
+      "via": "divisibility_strip",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Orth_ThmA_B4",
+      "to": "Frozen_5b31165d",
+      "via": "near_diff_strip",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Orth_ThmD",
+      "to": "Frozen_5b31165d",
+      "via": "prime_pool_equiv",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T38",
+      "to": "T53_T60",
+      "via": "Markoff_and_capacity_contraction",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "DSJC_Signed_Reduction",
+      "to": "Unweighted_E4P",
+      "status": "open",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "WinC_R3_QuarticPrimeKernelStrip",
+      "to": "DSJC_Signed_Reduction",
+      "status": "math_audited",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "LuckyPairs_RankGap",
+      "to": "Unweighted_E4P",
+      "status": "paused_N17_3_floor",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Direct_High_Spectrum_Repulsion",
+      "to": "Unweighted_E4P",
+      "status": "open",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "C6_Cubic_Frozen",
+      "to": "Frozen_5b31165d",
+      "status": "gap_1.665_paused",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "B_R3_CombTransferObstruction",
+      "to": "C6_Cubic_Frozen",
+      "status": "refutes_comb_transfer",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Blind_Discovery_Gen3",
+      "to": "Depth0_h2",
+      "status": "discovery_mode",
+      "edge_type": "unverified_bridge"
+    }
+  ],
+  "warning": "UNVERIFIED RETURN CHAIN: Frozen_5b31165d -> Depth0_h2 has NO certified mathematical return theorem in this repo; upstream platform Depth 0-7 cuts are external/unverified. Track B is paused in Gen 3."
+}

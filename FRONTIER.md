@@ -1,22 +1,36 @@
-# FRONTIER: Core Open Mathematical Obstructions (L0)
+# 当前研究前沿（2026-12-02）
 
-## Primary Open Problem (`Depth0_h2` \$\\iff E\_{4,P}(A) \\ll\_{P,\\varepsilon} M^\\varepsilon \|A\|^5\$)
+# CMR-D3-LV2-TARGETED-R2-20261202 / revision 9
 
-By `Audit_ThmA` and `Audit_Sec10`, the formal Lean target `h2` (`Cut5b31165d.lean`) is strictly equivalent to: \$\$\\forall P \\in \\mathbb Z\[X\]\\ (\\deg P \= 3),\\quad \\int\_0^1 \\left\|\\sum\_{x \\in A} e(\\alpha P(x))\\right\|^8 d\\alpha \\ll\_{P,\\varepsilon} M^\\varepsilon \|A\|^5 \\qquad (A \\subseteq \[1, M\]),\$\$ equivalently \$\|T\_P a\|*{L^8(\\mathbb T)} \\ll*{P,\\varepsilon} M^\\varepsilon \|a\|\_{\\ell^{8/5}}\$.
+# 权威快照与三窗任务包：https\://drive.google.com/drive/folders/1iM8kvdxblb8kRKVqA6q2GsvTU5frX3o5
 
-### Already Closed Regimes (No Further Work Needed)
+# MANIFEST：https\://drive.google.com/file/d/1cDECKB4dAUR6klX9vF3vqB4gEcY7e2xt/view
 
-- **Extremely sparse**: \$N \\le M^{\\varepsilon/2}\$ (from \$N^6\$).  
-- **Extremely dense**: \$N \\ge M^{1-\\varepsilon/2}\$ (from \$MN^4\$).  
-- **Small difference set**: \$\|A \- A\| \\le M^{\\varepsilon/2} N\$ (from generalized Hua bound \$M^\\varepsilon N^4 \|A \- A\|\$).  
-- **High-position short intervals**: \$A \\subseteq \[B, B+W\]\$ with \$W^2/B \= M^{o(1)}\$ (from \$\\sup\_h J\_{4,P}(A;h) \\ll M^\\varepsilon N^5\$).
+# ZIP：https\://drive.google.com/file/d/11R1GrRaLv8sIB5raw-PrOa2ApdENKUT5/view
 
-### Exact Remaining Gap
+# THEOREMS：https\://drive.google.com/file/d/1rmi\_xDMS499BNdy2SUXyeWCLCki6Uhzb/view
 
-- **General intermediate sparsity** (critically \$N \\asymp M^{1/2}\$): unconditional baseline is \$N^6\$, target is \$N^5\$ (any fixed power saving \$N^{6-\\delta}\$ or \$M^\\varepsilon N^5\$ is open).  
-- Local rigidity tools (divisor bounds, 3-factor identities, mixed differences, BSG) each introduce a new free parameter when summed globally. What is missing is a **global mechanism coupling many local fibers simultaneously**.  
-- **Two Converged Targets (Windows A/C)**:  
-  - **(a) Cross-frequency joint repulsion on the high-amplitude Fourier level set** \$\|T\_{P,p}(a)\| \> N^{3/4}\$ (since `WindowA_FourierLevelSet` already closes \$\|T\_{P,p}(a)\| \\le N^{3/4}\$ to \$M^\\varepsilon N^5\$).  
-  - **(b) Mixed sixth-moment coupling** \$\|1\_B \* 1\_S\|\_2^2 \\ll M^\\varepsilon N^{4-\\eta}\$ exploiting that \$B \= P(A)\$ and \$S \= B \+ B\$ share the exact same underlying cubic endpoints (or bypassing the 2D horizontal-separation injectivity loss in Lai–Wu Eq. (4.27)).
+# DEPENDENCIES：https\://drive.google.com/file/d/1\_l7CjUuXy4DiWbYT9bHDSCooOPNSKzEL/view
 
-*(Note: For the separate frozen-block subproblem `5b31165d` \$\\mathscr E(r) \\ll M^\\varepsilon N^{5-\\delta\_0}\$, see L1 file `SUBPROBLEM_FROZEN.md`.)*
+# Atlas 第二次攻坚 Outcome C 已审计接受；实际全局收益0；D3-LV2、SFR-high 未证。Atlas 额度保护暂停（用户报告5h剩39%）；Carbon 保留。常规 Proof Mode / Blind Discovery / Lean / 历史机制冻结。
+
+# A、B、C 一次性预研任务已准备，用户手动启动；A+B 联合消费 D3-LV2，C 是独立 OR 路径。禁止自动续轮或专家调用。
+
+# 调度书：https\://docs.google.com/document/d/1j1Ry3tNK35VAL\_e83qGvlD4JaZLyiwdO/edit
+
+# 以下旧版正文保留为历史记录，状态和文件指针以本段及 revision 9 ZIP 为准。
+
+# 
+
+# FRONTIER: Core Open Mathematical Obstructions (CMR-GEN3-R4-CLOSEOUT-20261201)
+
+- Final Target (Depth0\_h2): E\_{4,P}(A) \<\<\_{P,eps} M^eps \|A\|^5 (OPEN; Lean frozen).  
+- Stage Milestone: Unconditional E\_{4,P}(A) \<\<\_{P,eps} M^eps N^{6-delta} (delta \>= 0.01, i.e. N^{5.99}) on M asymp N^2 (OPEN).  
+- Global target\_exponent\_gain: 0\. Regular Proof Mode: FROZEN.
+
+## Four Standby Leaves (Hard Threshold Required for Admission)
+
+- Leaf O (OracleCommonY\_H / optional H\*): Unified box bound \#{x in \[1,M\] : P(x)+h,k not in B\_M, nu^{dist}\_{h,k}(x;M) \>= M^{0.45}} \<\<\_P M^{0.45} outside O\_P(M^{1.98}) shifts in G\_M (or Omega\_M).  
+- Leaf J (JointOverlapReturn): On the same real S witness graph F (using low growth of S and alpha/lambda coupling), C\_phys/C\_0 \>\> N^{-rho-o(1)} with rho \< 24/25.  
+- Leaf L (LMCRC\_Hypothesis\_R3\_C): C\_3(q,L,H,b;M) \<\<\_eps M^eps (HL)^{1/3} (P=X^3, 1 \<= L \<= q), or strict asymptotic counterexample in N^{4+gamma-o(1)} \<= q \<\< N^5, q \<= M^3 (excludes short-residue template only).  
+- Leaf T (TTCN-H1): On the same real U={3ax+b : x in A\_tail}, G\_3(U) \<\<\_{P,eps} M^eps n^{1.98} (or average T\_tr \<\< M^eps n^{4.98}) under transversality T1-T3 and distinct-t (conditional return floor N^{5.5}).

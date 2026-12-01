@@ -1,0 +1,38 @@
+{
+  "snapshot_id": "CMR-GEN3-R4-CLOSEOUT-20261201",
+  "revision": 6,
+  "status": "NO_ADMISSION / STOP_LOSS / FREEZE_REGULAR_PROOF_MODE",
+  "audit_report_ref": "Rounds/AUDIT_GEN3_R4_20261201.md",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_Gen3_R4_CLOSEOUT_20261201.zip",
+    "theorems": "THEOREMS_Gen3_R4_CLOSEOUT.json",
+    "dependencies": "DEPENDENCIES_Gen3_R4_CLOSEOUT.json",
+    "manifest": "MANIFEST_Gen3_R4_CLOSEOUT.json"
+  },
+  "theorem_count": 66,
+  "dependency_nodes": 49,
+  "dependency_edges": 45,
+  "core_file_sha256": {
+    "AGENTS.md": "463160a4b5a573184fa0545828c68803707d1594458ffbf6316ef0b9142530b0",
+    "BOOTSTRAP_L0.md": "7dce997b69491bb380f52c82842b9f600a22e981666236c4e3117750984668f4",
+    "TARGET.md": "a0ebce9532b61b85ba284033e9528f9447d7d89ba71c73a781f8d8210112f4ad",
+    "FRONTIER.md": "67270b8f81fa453b6af558af64fa410d5dd77e76952ea7ecb824afeb3332b97e",
+    "DEAD_ENDS.md": "1bece3d23b3fe1ad773db89240861fba80fe714c6dc898ae3c15c9cf96ee213e",
+    "THEOREMS.json": "5d4218b107f5be89c13874e5ab2944221112721e66209983fb840a7b4b96ca55",
+    "DEPENDENCIES.json": "79d5ae7e8127af46b71086d764f68aff2065e6788e962069b9015a0c65a29598",
+    "Discovery/HYPOTHESES.md": "006531f906cc8d83fd0a58784520477a946d1388b1a9b7432ef24251b31d43eb",
+    "Discovery/GENERATION_LOG.md": "e2875cb32bdfa50c54d3713087d6df1ff321d1a7a28cf0eb1a858c97b3a3645c",
+    "Discovery/EXPERT_LOG.md": "1df5e67431446ca7d1d875def400d1b8231e718b407a88e18580a4fdfc397bcd",
+    "Discovery/EXPERT_BRIEF_GEN3_R3.md": "95f5f6118f19b3a82a24d07df9602f52fdea305d57e34d42c4aa7b8884c62423",
+    "Discovery/BLIND_SEEDS_R4.md": "f3d893d86bbb4f4dd30845823177a025e134efb929005a5551760319afab89b0",
+    "Rounds/GEN3_R1_RECORDS_20261201.md": "f1d78c08ffed6e6b64d1ef82ecfe898a150cb107c30a1ea22aa76ac1ebebeb6c",
+    "Rounds/GEN3_R2_RECORDS_20261201.md": "74efb2495f8a6197bde2c1139637607cb4ba78c994caa5ab0381b993605c4cfb",
+    "Rounds/AUDIT_GEN3_R2_20261201.md": "dae1f6990e6f786016535039819fc7c09185406b738319a8dcb2a3d7d2edcc50",
+    "Rounds/GEN3_R3_RECORDS_20261201.md": "c91e36954bf199f1c507ab9ff7f4598458c862e31c73a9eeae1b39b0ce1c46d6",
+    "Rounds/AUDIT_GEN3_R3_20261201.md": "93d8ee8dfd4970af386de9a5c4bee3c38f9375df76a17e093cd4eeda37af8bd5",
+    "Rounds/GEN3_R3_WINA_RAW_20261201.md": "1c4aa471d69663a98fc93badc7cf742bbc0f49afbb1b156f097827a07b308057",
+    "Rounds/GEN3_R4_RECORDS_20261201.md": "ca159bb09c0f3187e4c0dc68344a6938f4d01dec7ce65cf7e522724c18e0cb36",
+    "Rounds/AUDIT_GEN3_R4_20261201.md": "a76dc36804a2c236b0bec1008e108ef8c257d7b9abe225d3d61e29d8b5acd395"
+  },
+  "archive_sha256": "665ac26267619240c81e98cb6b90f6ba11febfee40dee1ed4acfe386df451e70"
+}
