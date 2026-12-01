@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace GoldbachEighthMoment.Rounds30to32
+
 
 /-- Oddness of `u^2 + u*v + v^2` when `u` and `v` are odd integers. -/
 theorem odd_sq_add_mul_add_sq {u v : ℤ} (hu : Odd u) (hv : Odd v) :
@@ -9,6 +11,7 @@ theorem odd_sq_add_mul_add_sq {u v : ℤ} (hu : Odd u) (hv : Odd v) :
   rcases hv with ⟨b, rfl⟩
   refine ⟨2 * a ^ 2 + 2 * a * b + 2 * b ^ 2 + 3 * a + 3 * b + 1, ?_⟩
   ring
+
 
 /-- **Round 31 Core Lemma (Cube Bijection on Odd Units Mod `2^k`)**:
 If `u, v : ℤ` are odd and `2^k ∣ u^3 - v^3`, then `2^k ∣ u - v`. -/
@@ -25,6 +28,7 @@ theorem odd_cube_mod_pow2_inj {u v : ℤ} {k : ℕ}
   have hcop : IsCoprime ((2 : ℤ) ^ k) (u ^ 2 + u * v + v ^ 2) :=
     (hcop2.symm.pow_left : IsCoprime ((2 : ℤ) ^ k) (u ^ 2 + u * v + v ^ 2))
   exact hcop.dvd_of_dvd_mul_right h
+
 
 /-- **Round 31 Theorem 24 (Equation 152, Endpoint Congruence)**:
 If `w₁ = 2^v * u₁` and `w₂ = 2^v * u₂` with `u₁, u₂` odd, `3 * v ≤ k`,
@@ -56,6 +60,7 @@ theorem endpoint_congruence_of_cube_diff {u₁ u₂ : ℤ} {v k : ℕ}
   rw [hsplit2, hid2]
   exact mul_dvd_mul_left ((2 : ℤ) ^ v) hu_dvd
 
+
 /-- **Round 30 Small-Integer Modulus Rigidity**:
 If `L^3 ∣ D` and `|D| < L^3` for `L ≥ 1`, then `D = 0`. -/
 theorem zero_of_dvd_pow3_of_abs_lt {L D : ℤ} (_hL : 0 < L)
@@ -63,6 +68,7 @@ theorem zero_of_dvd_pow3_of_abs_lt {L D : ℤ} (_hL : 0 < L)
   by_contra hne
   have hle : L ^ 3 ≤ |D| := Int.le_abs_of_dvd hne hdvd
   omega
+
 
 /-- **Round 31 Block-Interval Residue Counting Bound**:
 Any `Finset ℕ` `S ⊆ Icc a (a + L)` whose elements are pairwise congruent modulo `M > 0`
@@ -111,5 +117,6 @@ theorem card_filter_mod_interval_le {a L M : ℕ} (hM : 0 < M) (S : Finset ℕ)
     simpa [Nat.card_Icc] using hcard
   · rw [Finset.not_nonempty_iff_eq_empty.mp hne, Finset.card_empty]
     exact Nat.zero_le _
+
 
 end GoldbachEighthMoment.Rounds30to32

@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace RatioChordAndGcdBudget
+
 
 /-- Linear-projection cubic chord identity (T40):
     if `x - x' = b * t` and `y - y' = -a * t`, then
@@ -14,6 +16,7 @@ theorem linear_proj_cubic_diff_identity (x y x' y' a b t : ℤ)
   rw [hx', hy']
   ring
 
+
 /-- Proportional cubic chord identity (T43):
     if `x₁ - y₁ = b * g` and `x₂ - y₂ = a * g`, then
     `4 * (a * (x₁^3 - y₁^3) - b * (x₂^3 - y₂^3))` factors through `a * b * g`. -/
@@ -26,6 +29,7 @@ theorem proportional_cubic_diff_identity (x₁ y₁ x₂ y₂ a b g : ℤ)
   rw [hx₁, hx₂]
   ring
 
+
 /-- Divisibility of `4 * v` by `g` for proportional cubic chords. -/
 theorem proportional_step_dvd_four_v {x₁ y₁ x₂ y₂ a b g v : ℤ}
     (h₁ : x₁ - y₁ = b * g) (h₂ : x₂ - y₂ = a * g)
@@ -35,6 +39,7 @@ theorem proportional_step_dvd_four_v {x₁ y₁ x₂ y₂ a b g v : ℤ}
   rw [hv]
   refine ⟨a * b * (3 * (x₁ + y₁ - (x₂ + y₂)) * (x₁ + y₁ + (x₂ + y₂)) + (b ^ 2 - a ^ 2) * g ^ 2), ?_⟩
   linarith
+
 
 /-- Exact divisor-factorization formula for the quadratic difference factor of proportional chords
     when `a > 0, b > 0, g ≠ 0`. -/
@@ -53,6 +58,7 @@ theorem proportional_quadratic_factor_eq_div {x₁ y₁ x₂ y₂ a b g v : ℤ}
     linarith
   rw [hmul, Int.mul_ediv_cancel_left _ habg]
 
+
 /-- Exact cancellation of the `B^2` term for proportional chords in a common window `[B, B + W]`. -/
 theorem proportional_window_linear_cancel (B ξ₁ η₁ ξ₂ η₂ a b : ℤ)
     (hprop : a * (ξ₁ - η₁) = b * (ξ₂ - η₂)) :
@@ -65,6 +71,7 @@ theorem proportional_window_linear_cancel (B ξ₁ η₁ ξ₂ η₂ a b : ℤ)
         3 * B * (a * (ξ₁ ^ 2 - η₁ ^ 2) - b * (ξ₂ ^ 2 - η₂ ^ 2)) +
         (a * (ξ₁ ^ 3 - η₁ ^ 3) - b * (ξ₂ ^ 3 - η₂ ^ 3)) := by ring
   rw [hexpand, hprop, sub_self, mul_zero, zero_add]
+
 
 /-- Quantitative `O(B * W^2 + W^3)` upper bound when `0 ≤ ξᵢ, ηᵢ ≤ W` and `0 ≤ B`. -/
 theorem proportional_window_abs_bound {B W ξ₁ η₁ ξ₂ η₂ a b : ℤ}
@@ -122,6 +129,7 @@ theorem proportional_window_abs_bound {B W ξ₁ η₁ ξ₂ η₂ a b : ℤ}
         |a * (ξ₁ ^ 3 - η₁ ^ 3) - b * (ξ₂ ^ 3 - η₂ ^ 3)| := abs_add_le _ _
     _ ≤ 3 * (a + b) * B * W ^ 2 + (a + b) * W ^ 3 := add_le_add h1 h2
 
+
 /-- Witness extraction for large-GCD pairs: if `G ≤ Nat.gcd h.natAbs d.natAbs`,
     then `q = Nat.gcd h.natAbs d.natAbs` satisfies `G ≤ q`, `(q : ℤ) ∣ h`, and `(q : ℤ) ∣ d`. -/
 theorem exists_common_divisor_ge_of_gcd_ge {h d : ℤ} {G : ℕ}
@@ -130,6 +138,7 @@ theorem exists_common_divisor_ge_of_gcd_ge {h d : ℤ} {G : ℕ}
   refine ⟨Nat.gcd h.natAbs d.natAbs, hG, ?_, ?_⟩
   · exact Int.natCast_dvd.mpr (Nat.gcd_dvd_left h.natAbs d.natAbs)
   · exact Int.natCast_dvd.mpr (Nat.gcd_dvd_right h.natAbs d.natAbs)
+
 
 /-- Finite sum swap / divisor-counting identity used in the global GCD convolution budget (T46):
     summing `w x` over `q ∈ Q` dividing `f x` equals `∑ x ∈ S, (Q.filter (fun q => q ∣ f x)).card * w x`. -/
@@ -140,5 +149,6 @@ theorem sum_filter_dvd_swap {α : Type*} (Q : Finset ℕ) (S : Finset α)
   simp_rw [Finset.sum_filter, Finset.sum_comm (s := Q) (t := S)]
   refine Finset.sum_congr rfl (fun x _ => ?_)
   rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul]
+
 
 end RatioChordAndGcdBudget

@@ -1,9 +1,11 @@
 import Mathlib
 
+
 -- child 1 zh: 存在一对 2 对 2 多项式值碰撞 P(a_i1)+P(a_i2)=P(b_j1)+P(b_j2) 的 8 元组计数上界（由 E_2 除数界直接闭合，达 O(M^ε |A|^4)）。
 -- child 1 en: Count of 8-tuples in the 5b31165d residual admitting a 2-vs-2 value collision P(a_i1)+P(a_i2)=P(b_j1)+P(b_j2), bounded by C * M^eps * |A|^5 via the elementary E_2 divisor bound.
 -- child 2 zh: 无任何 2 对 2 多项式值碰撞的 5b31165d 残差 8 元组计数上界。
 -- child 2 en: Count of 8-tuples in the 5b31165d residual with no 2-vs-2 value collision P(a_i1)+P(a_i2)=P(b_j1)+P(b_j2).
+
 
 theorem Conjectures.Cuts.Cut5b31165d
     (h1 : ∀ (x1 : Polynomial ℤ), x1.natDegree = (3 : ℕ) → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, (↑x6 : ℝ) ^ (x3 / (3 : ℝ)) < (↑x8.card : ℝ) → (↑{x11 ∈ {x11 ∈ {x11 ∈ {x11 ∈ {x11 ∈ (Fintype.piFinset fun (x11 : Fin (4 : ℕ)) => x8).product (Fintype.piFinset fun (x11 : Fin (4 : ℕ)) => x8) | ∑ x12 : Fin (4 : ℕ), Polynomial.eval (↑(x11.1 x12) : ℤ) x1 = ∑ x12 : Fin (4 : ℕ), Polynomial.eval (↑(x11.2 x12) : ℤ) x1 ∧ ∀ (x12 : Fin (4 : ℕ) × Fin (4 : ℕ)), x11.1 x12.1 ≠ x11.2 x12.2} | ∀ (x12 x13 : Fin (4 : ℕ) × Fin (4 : ℕ)), x12.1 ≠ x12.2 → x13.1 ≠ x13.2 → x11.1 x12.1 + x11.1 x12.2 ≠ x11.2 x13.1 + x11.2 x13.2 ∧ x11.1 x12.1 ^ (2 : ℕ) + x11.1 x12.2 ^ (2 : ℕ) ≠ x11.2 x13.1 ^ (2 : ℕ) + x11.2 x13.2 ^ (2 : ℕ)} | (Finset.image x11.1 Finset.univ ∪ Finset.image x11.2 Finset.univ).card = (8 : ℕ) ∧ ∑ x12 : Fin (4 : ℕ), x11.1 x12 ≠ ∑ x12 : Fin (4 : ℕ), x11.2 x12} | {x12 ∈ Finset.Icc (1 : ℤ) (Int.ofNat x6) | Polynomial.eval x12 x1 = Polynomial.eval (↑(x11.1 (0 : Fin (4 : ℕ))) : ℤ) x1 + Polynomial.eval (↑(x11.1 (1 : Fin (4 : ℕ))) : ℤ) x1 + Polynomial.eval (↑(x11.1 (2 : Fin (4 : ℕ))) : ℤ) x1}.card = (0 : ℕ)} | (0 : ℕ) < {p ∈ (Finset.univ : Finset ((Fin (4 : ℕ) × Fin (4 : ℕ)) × (Fin (4 : ℕ) × Fin (4 : ℕ)))) | p.1.1 ≠ p.1.2 ∧ p.2.1 ≠ p.2.2 ∧ Polynomial.eval (↑(x11.1 p.1.1) : ℤ) x1 + Polynomial.eval (↑(x11.1 p.1.2) : ℤ) x1 = Polynomial.eval (↑(x11.2 p.2.1) : ℤ) x1 + Polynomial.eval (↑(x11.2 p.2.2) : ℤ) x1}.card}.card : ℝ) ≤ x5 * (↑x6 : ℝ) ^ x3 * (↑x8.card : ℝ) ^ (5 : ℕ))

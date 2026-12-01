@@ -1,12 +1,15 @@
 import Mathlib
 
+
 namespace CubicChordFiniteDiff
+
 
 /-- If `p` divides `a - b`, then `p` divides `a^3 - b^3`. -/
 theorem dvd_cube_sub_of_dvd_sub {a b p : ℤ} (hp : p ∣ a - b) : p ∣ a ^ 3 - b ^ 3 := by
   have h : a ^ 3 - b ^ 3 = (a - b) * (a ^ 2 + a * b + b ^ 2) := by ring
   rw [h]
   exact dvd_mul_of_dvd_left hp _
+
 
 /-- Normalized vertical coordinate of a cubic chord `(a - b) / p = h`. -/
 theorem chord_vertical_identity {a b p h : ℤ} (hp : p ≠ 0) (ha : a = b + p * h) :
@@ -15,6 +18,7 @@ theorem chord_vertical_identity {a b p h : ℤ} (hp : p ≠ 0) (ha : a = b + p *
   have h_eq : (b + p * h) ^ 3 - b ^ 3 = p * (3 * h * b ^ 2 + 3 * p * h ^ 2 * b + p ^ 2 * h ^ 3) := by
     ring
   rw [h_eq, Int.mul_ediv_cancel_left _ hp]
+
 
 /-- Strict monotonicity / endpoint uniqueness for normalized cubic chords with `p > 0, h > 0, b > 0`. -/
 theorem chord_endpoint_unique {p h b₁ b₂ : ℤ} (hp : 0 < p) (hh : 0 < h)
@@ -31,12 +35,14 @@ theorem chord_endpoint_unique {p h b₁ b₂ : ℤ} (hp : 0 < p) (hh : 0 < h)
     · omega
   · omega
 
+
 /-- Exact factorization of the vertical difference between two parallel cubic chords
     shifted by `w` at step `p * h`. -/
 theorem vertical_diff_factor (b w p h : ℤ) :
     ((b + w + p * h) ^ 3 - (b + w) ^ 3) - ((b + p * h) ^ 3 - b ^ 3) =
       3 * p * h * w * (2 * b + w + p * h) := by
   ring
+
 
 /-- Normalized vertical difference `(k₂ - k₁)` after dividing by `p ≠ 0`. -/
 theorem normalized_vertical_diff_factor {b w p h : ℤ} (hp : p ≠ 0) :
@@ -49,6 +55,7 @@ theorem normalized_vertical_diff_factor {b w p h : ℤ} (hp : p ≠ 0) :
   rw [h1, h2, Int.mul_ediv_cancel_left _ hp, Int.mul_ediv_cancel_left _ hp]
   ring
 
+
 /-- Nonvanishing of the vertical difference when `p > 0, h > 0, b > 0, b + w > 0, w ≠ 0`. -/
 theorem vertical_diff_ne_zero {b w p h : ℤ} (hp : 0 < p) (hh : 0 < h)
     (hb : 0 < b) (hbw : 0 < b + w) (hw : w ≠ 0) :
@@ -60,6 +67,7 @@ theorem vertical_diff_ne_zero {b w p h : ℤ} (hp : 0 < p) (hh : 0 < h)
     · omega
     · exact hw hw0
   · omega
+
 
 /-- Divisibility and uniqueness of the base point `b` from `3 * h * w * (2 * b + w + p * h) = t`. -/
 theorem vertical_diff_dvd_and_unique {b₁ b₂ w p h t : ℤ} (hh : h ≠ 0) (hw : w ≠ 0)
@@ -76,5 +84,6 @@ theorem vertical_diff_dvd_and_unique {b₁ b₂ w p h t : ℤ} (hh : h ≠ 0) (h
       · exact absurd hw0 hw
     · omega
   exact ⟨hdvd_h, hdvd_w, hb⟩
+
 
 end CubicChordFiniteDiff

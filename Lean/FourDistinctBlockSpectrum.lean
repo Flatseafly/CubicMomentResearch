@@ -1,31 +1,39 @@
 import Mathlib
 
+
 namespace FourDistinctBlockSpectrum
+
 
 /-- Power sum of order `k` over a finite index set `J`. -/
 def powerSum {ι : Type*} (J : Finset ι) (f : ι → ℝ) (k : ℕ) : ℝ :=
   ∑ j ∈ J, (f j) ^ k
 
+
 /-- Ordered 1-block sum. -/
 def distinct1Sum {ι : Type*} (J : Finset ι) (f : ι → ℝ) : ℝ :=
   ∑ j₁ ∈ J, f j₁
+
 
 /-- Ordered 2-distinct-block product sum. -/
 def distinct2Sum {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) : ℝ :=
   ∑ j₁ ∈ J, ∑ j₂ ∈ J.erase j₁, f j₁ * f j₂
 
+
 /-- Ordered 3-distinct-block product sum. -/
 def distinct3Sum {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) : ℝ :=
   ∑ j₁ ∈ J, ∑ j₂ ∈ J.erase j₁, ∑ j₃ ∈ (J.erase j₁).erase j₂, f j₁ * f j₂ * f j₃
+
 
 /-- Ordered 4-distinct-block product sum. -/
 def distinct4Sum {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) : ℝ :=
   ∑ j₁ ∈ J, ∑ j₂ ∈ J.erase j₁, ∑ j₃ ∈ (J.erase j₁).erase j₂,
     ∑ j₄ ∈ ((J.erase j₁).erase j₂).erase j₃, f j₁ * f j₂ * f j₃ * f j₄
 
+
 lemma distinct1Sum_eq_powerSum {ι : Type*} (J : Finset ι) (f : ι → ℝ) :
     distinct1Sum J f = powerSum J f 1 := by
   simp [distinct1Sum, powerSum]
+
 
 lemma distinct2Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι} (ha : a ∉ J)
     (f : ι → ℝ) :
@@ -53,6 +61,7 @@ lemma distinct2Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι}
             Finset.sum_congr rfl fun j₁ _ => mul_comm _ _
           rw [h_comm, ← Finset.mul_sum]
           ring
+
 
 lemma distinct3Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι} (ha : a ∉ J)
     (f : ι → ℝ) :
@@ -123,6 +132,7 @@ lemma distinct3Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι}
             ring
           rw [h_assoc1, h_assoc2, h_assoc3]
           ring
+
 
 lemma distinct4Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι} (ha : a ∉ J)
     (f : ι → ℝ) :
@@ -206,6 +216,7 @@ lemma distinct4Sum_insert {ι : Type*} [DecidableEq ι] {a : ι} {J : Finset ι}
           rw [h_head, Finset.sum_add_distrib, h_tail1, h_tail2]
           ring
 
+
 /-- Newton identity for ordered 2-distinct-block products. -/
 theorem distinct2Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) :
     distinct2Sum J f = (powerSum J f 1) ^ 2 - powerSum J f 2 := by
@@ -215,6 +226,7 @@ theorem distinct2Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f 
     rw [distinct2Sum_insert ha, ih, distinct1Sum_eq_powerSum]
     simp only [powerSum, Finset.sum_insert ha]
     ring
+
 
 /-- Newton identity for ordered 3-distinct-block products. -/
 theorem distinct3Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) :
@@ -226,6 +238,7 @@ theorem distinct3Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f 
     rw [distinct3Sum_insert ha, ih, distinct2Sum_eq_newton]
     simp only [powerSum, Finset.sum_insert ha]
     ring
+
 
 /-- Newton identity for ordered 4-distinct-block products `24 * e_4(f)`. -/
 theorem distinct4Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f : ι → ℝ) :
@@ -239,6 +252,7 @@ theorem distinct4Sum_eq_newton {ι : Type*} [DecidableEq ι] (J : Finset ι) (f 
     rw [distinct4Sum_insert ha, ih, distinct3Sum_eq_newton]
     simp only [powerSum, Finset.sum_insert ha]
     ring
+
 
 /-- Triangle inequality upper bound for the 4-distinct-block product sum. -/
 theorem abs_distinct4Sum_le_sum_abs_pow_four {ι : Type*} [DecidableEq ι]
@@ -315,6 +329,7 @@ theorem abs_distinct4Sum_le_sum_abs_pow_four {ι : Type*} [DecidableEq ι]
         rw [← Finset.sum_mul]
         ring
 
+
 /-- Elementary four-term AM-GM inequality on reals. -/
 lemma four_term_am_gm {a b c d : ℝ} :
     4 * (a * b * c * d) ≤ a ^ 4 + b ^ 4 + c ^ 4 + d ^ 4 := by
@@ -324,10 +339,12 @@ lemma four_term_am_gm {a b c d : ℝ} :
     nlinarith [sq_nonneg (a * b - c * d)]
   linarith
 
+
 lemma pow_four_nonneg_real (x : ℝ) : 0 ≤ x ^ 4 := by
   have hx : x ^ 4 = (x ^ 2) ^ 2 := by ring
   rw [hx]
   exact sq_nonneg _
+
 
 lemma sum_pow_four_eq_zero_imp {κ : Type*} (Ξ : Finset κ) (g : κ → ℝ)
     (hg : ∑ ξ ∈ Ξ, (g ξ) ^ 4 = 0) : ∀ ξ ∈ Ξ, g ξ = 0 := by
@@ -336,6 +353,7 @@ lemma sum_pow_four_eq_zero_imp {κ : Type*} (Ξ : Finset κ) (g : κ → ℝ)
     (Finset.sum_eq_zero_iff_of_nonneg (fun y _ => pow_four_nonneg_real (g y))).mp hg ξ hξ
   have h2 : (g ξ) ^ 2 = 0 := by nlinarith [sq_nonneg ((g ξ) ^ 2)]
   exact sq_eq_zero_iff.mp h2
+
 
 /-- Four-tuple Hölder bound on finite frequency sets. -/
 lemma sum_four_prod_le_l4 {ι κ : Type*} (Ξ : Finset κ) (V : ι → κ → ℝ)
@@ -416,6 +434,7 @@ lemma sum_four_prod_le_l4 {ι κ : Type*} (Ξ : Finset κ) (V : ι → κ → �
           rw [Finset.sum_congr rfl h_eq, one_mul] at h_scaled
           exact h_scaled
 
+
 /-- Elementary `ℓ⁴` Minkowski inequality for block spectra:
     `∑_ξ (∑_j V(j, ξ))^4 ≤ (∑_j (∑_ξ V(j, ξ)^4)^(1/4))^4`. -/
 theorem sum_l4_norm_le {ι κ : Type*} (J : Finset ι) (Ξ : Finset κ) (V : ι → κ → ℝ) :
@@ -472,5 +491,6 @@ theorem sum_l4_norm_le {ι κ : Type*} (J : Finset ι) (Ξ : Finset κ) (V : ι 
   rw [Finset.sum_comm]
   refine Finset.sum_le_sum fun j₄ _ => ?_
   exact sum_four_prod_le_l4 Ξ V j₁ j₂ j₃ j₄
+
 
 end FourDistinctBlockSpectrum

@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace GoldbachEighthMoment.Rounds33to34
+
 
 /-- **Round 34 Theorem 38 (Algebraic Core, Eq. 291)**:
 If `x₁ - y₁ + x₂ - y₂ = ℓ` and `x₁^3 - y₁^3 + x₂^3 - y₂^3 = c`, then
@@ -23,12 +25,14 @@ theorem chord_sum_cubic_factor {x₁ y₁ x₂ y₂ ℓ c : ℤ}
     _ = (ℓ - x₁) ^ 3 - (c - x₁ ^ 3) := by rw [← hsub, hc]
     _ = (ℓ - x₁) ^ 3 - c + x₁ ^ 3 := by ring
 
+
 /-- **Round 34 Theorem 38 (Pairwise-Sum Recovery)**:
 Three integers `a, b, d` are uniquely determined by their pairwise sums `a + b`, `b + d`, `d + a`. -/
 theorem eq_of_pairwise_sums_eq {a b d a' b' d' : ℤ}
     (h1 : a + b = a' + b') (h2 : b + d = b' + d') (h3 : d + a = d' + a') :
     a = a' ∧ b = b' ∧ d = d' := by
   refine ⟨by linarith, by linarith, by linarith⟩
+
 
 /-- **Round 34 Theorem 46 (Complement Divisor Containment, Eq. 331)**:
 For any integers `t, a, b`, `gcd (t + a) (t + b)` divides `a - b`. -/
@@ -39,6 +43,7 @@ theorem gcd_add_dvd_sub (t a b : ℤ) :
   have hsub : a - b = (t + a) - (t + b) := by ring
   rw [hsub]
   exact dvd_sub hd1 hd2
+
 
 /-- **Round 33 Lemma 35 (Weighted Hyperplane Separation ≥ 7/10)**:
 For any nonnegative weights `w : (Fin 4 → Bool) → ℝ` on the 15 nonzero Boolean vertices,
@@ -55,6 +60,7 @@ private def hpNormals : Fin 8 → (Fin 4 → ℤ)
   | 6 => ![  1,  1, -2,  1]
   | 7 => ![  1,  1,  1, -2]
 
+
 private noncomputable def hpWeight : Fin 8 → ℝ
   | 0 => 3 / 20
   | 1 => 3 / 20
@@ -65,15 +71,19 @@ private noncomputable def hpWeight : Fin 8 → ℝ
   | 6 => 1 / 10
   | 7 => 1 / 10
 
+
 private def bDot (n : Fin 4 → ℤ) (v : Fin 4 → Bool) : ℤ :=
   ∑ i : Fin 4, n i * (if v i then 1 else 0)
+
 
 private theorem hpWeight_sum : (∑ k : Fin 8, hpWeight k) = 1 := by
   simp [Fin.sum_univ_eight, hpWeight]
   norm_num
 
+
 private theorem hpWeight_nonneg (k : Fin 8) : 0 ≤ hpWeight k := by
   fin_cases k <;> norm_num [hpWeight]
+
 
 private theorem vertex_sep_ge_7_10 (v : Fin 4 → Bool) (hv : v ≠ fun _ => false) :
     (7 : ℝ) / 10 ≤ ∑ k : Fin 8, if bDot (hpNormals k) v ≠ 0 then hpWeight k else 0 := by
@@ -99,6 +109,7 @@ private theorem vertex_sep_ge_7_10 (v : Fin 4 → Bool) (hv : v ≠ fun _ => fal
       Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
       h0, h1, h2, h3]
     norm_num
+
 
 theorem weighted_hyperplane_separation (w : (Fin 4 → Bool) → ℝ)
     (hw : ∀ v, 0 ≤ w v) :
@@ -141,5 +152,6 @@ theorem weighted_hyperplane_separation (w : (Fin 4 → Bool) → ℝ)
       (7 : ℝ) / 10 * ∑ v ∈ V, w v := by
     rw [← Finset.sum_mul, hpWeight_sum, one_mul]
   linarith
+
 
 end GoldbachEighthMoment.Rounds33to34

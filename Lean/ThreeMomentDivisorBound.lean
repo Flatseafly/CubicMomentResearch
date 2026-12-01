@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace ThreeMomentDivisorBound
+
 
 /-- Algebraic identity relating the first three moment differences of four integers
     to the product of their four cross-differences. -/
@@ -9,6 +11,7 @@ theorem threeMoment_crossDiff_identity (a b c d : ℤ) :
       3 * (a ^ 2 + b ^ 2 - c ^ 2 - d ^ 2) ^ 2 - (a + b - c - d) ^ 4 =
     -12 * (a - c) * (a - d) * (b - c) * (b - d) := by
   ring
+
 
 /-- Hypothesis-packaged form of the three-moment cross-difference identity. -/
 theorem threeMoment_crossDiff_identity_of_eq {a b c d l mu nu : ℤ}
@@ -20,6 +23,7 @@ theorem threeMoment_crossDiff_identity_of_eq {a b c d l mu nu : ℤ}
   subst hl; subst hmu; subst hnu
   exact threeMoment_crossDiff_identity a b c d
 
+
 /-- When the first moment difference vanishes, the second moment difference equals
     2 * (a - c) * (a - d). -/
 theorem twoMoment_eq_of_oneMoment_zero {a b c d : ℤ}
@@ -28,6 +32,7 @@ theorem twoMoment_eq_of_oneMoment_zero {a b c d : ℤ}
   have hd : d = a + b - c := by linarith
   rw [hd]
   ring
+
 
 /-- Translation uniqueness: two quadruples of pairwise distinct integers with identical
     three-moment differences and identical four cross-differences must be equal. -/
@@ -71,6 +76,7 @@ theorem translation_uniqueness {a b c d a' b' c' d' : ℤ}
       · exact False.elim (hl0 hhl)
   refine ⟨?_, ?_, ?_, ?_⟩ <;> linarith
 
+
 /-- Elementary prime-power bound: for any prime p >= 2 and eps > 0,
     (k + 1) <= (1 / min 1 (eps * log 2)) * p ^ (k * eps). -/
 private lemma nat_add_one_le_prime_pow {p k : ℕ} (hp : 2 ≤ p) {eps : ℝ} (heps : 0 < eps) :
@@ -102,6 +108,7 @@ private lemma nat_add_one_le_prime_pow {p k : ℕ} (hp : 2 ≤ p) {eps : ℝ} (h
   calc ((k + 1 : ℕ) : ℝ)
       ≤ (1 / delta) * Real.exp ((k : ℝ) * delta) := h3
     _ ≤ (1 / delta) * (p : ℝ) ^ ((k : ℝ) * eps) := by gcongr
+
 
 /-- Elementary O_eps(n^eps) upper bound on the number of divisors of any positive integer n. -/
 theorem divisor_card_le_rpow {eps : ℝ} (heps : 0 < eps) :
@@ -222,6 +229,7 @@ theorem divisor_card_le_rpow {eps : ℝ} (heps : 0 < eps) :
     _ ≤ C * ∏ p ∈ n.primeFactors, (p : ℝ) ^ ((n.factorization p : ℝ) * eps) := by
         gcongr
 
+
 /-- Helper: any nonzero integer factor dividing K in Z belongs to signed divisors of K.natAbs. -/
 private lemma mem_signedDivisors_of_dvd {z : ℤ} {N : ℕ} (_hz : z ≠ 0) (hdvd : z.natAbs ∣ N)
     (hN : N ≠ 0) :
@@ -233,6 +241,7 @@ private lemma mem_signedDivisors_of_dvd {z : ℤ} {N : ℕ} (_hz : z ≠ 0) (hdv
     simp [← hz_pos]
   · refine ⟨(z.natAbs, -1), Finset.mem_product.mpr ⟨hmem_div, by simp⟩, ?_⟩
     linarith [hz_neg]
+
 
 /-- Predicate for a quadruple of integers in Icc 1 M being pairwise distinct
     and having fixed three-moment differences (l, mu, nu). -/
@@ -247,11 +256,13 @@ def validQuad (M : ℕ) (l mu nu : ℤ) (q : ℤ × ℤ × ℤ × ℤ) : Bool :=
     a ^ 2 + b ^ 2 - c ^ 2 - d ^ 2 = mu ∧
     a ^ 3 + b ^ 3 - c ^ 3 - d ^ 3 = nu)
 
+
 /-- Finite set of all valid quadruples in [1, M]^4 with three-moment differences (l, mu, nu). -/
 def validQuadFinset (M : ℕ) (l mu nu : ℤ) : Finset (ℤ × ℤ × ℤ × ℤ) :=
   let box : Finset ℤ := Finset.Icc 1 (M : ℤ)
   (((box ×ˢ box) ×ˢ (box ×ˢ box)).image (fun x => (x.1.1, x.1.2, x.2.1, x.2.2))).filter
     (fun q => validQuad M l mu nu q)
+
 
 /-- Main divisor-bound counting theorem for the three-moment system:
     for every eps > 0, there exists C > 0 such that for every M >= 2 and every (l, mu, nu),
@@ -408,5 +419,6 @@ theorem threeMoment_quad_card_le {eps : ℝ} (heps : 0 < eps) :
       Finset.not_nonempty_iff_eq_empty.mp hS
     rw [hS_empty, Finset.card_empty, Nat.cast_zero]
     positivity
+
 
 end ThreeMomentDivisorBound

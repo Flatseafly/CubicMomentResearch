@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace TwoMomentSumDivisorBound
+
 
 /-- Cubic sum factorization identity for the two-moment system. -/
 theorem cubic_sum_factorization {x1 y1 x2 y2 l c : ℤ}
@@ -10,6 +12,7 @@ theorem cubic_sum_factorization {x1 y1 x2 y2 l c : ℤ}
   subst hl; subst hc
   ring
 
+
 /-- Recovery of (y1, x2, y2) from the three cross-factors (x2 - y1, x2 - y2, -y1 - y2). -/
 theorem recover_from_three_factors {y1 x2 y2 y1' x2' y2' : ℤ}
     (h1 : x2 - y1 = x2' - y1')
@@ -17,6 +20,7 @@ theorem recover_from_three_factors {y1 x2 y2 y1' x2' y2' : ℤ}
     (h3 : -y1 - y2 = -y1' - y2') :
     y1 = y1' ∧ x2 = x2' ∧ y2 = y2' := by
   refine ⟨?_, ?_, ?_⟩ <;> linarith
+
 
 /-- Degenerate branch: when the right-hand side vanishes and x2 > y2, y1 >= 1, y2 >= 1,
     we must have x2 = y1, and (x1 - y2 = l, x1^3 - y2^3 = c). -/
@@ -41,6 +45,7 @@ theorem degenerate_branch_eq {x1 y1 x2 y2 l c : ℤ}
   · rw [hx2y1] at hl; linarith
   · rw [hx2y1] at hc; linarith
 
+
 /-- Uniqueness of (x1, y2) from (x1 - y2 = l, x1^3 - y2^3 = c) when l > 0 and x1, y2 >= 1. -/
 theorem unique_pair_of_diff_cubic {x1 y2 x1' y2' l c : ℤ}
     (hl_pos : 0 < l) (_hx1 : 1 ≤ x1) (hy2 : 1 ≤ y2) (_hx1' : 1 ≤ x1') (hy2' : 1 ≤ y2')
@@ -60,6 +65,7 @@ theorem unique_pair_of_diff_cubic {x1 y2 x1' y2' l c : ℤ}
     · linarith
     · exfalso; linarith
   refine ⟨by linarith, by linarith⟩
+
 
 /-- Elementary prime-power bound for the divisor counting lemma. -/
 private lemma nat_add_one_le_prime_pow {p k : ℕ} (hp : 2 ≤ p) {eps : ℝ} (heps : 0 < eps) :
@@ -91,6 +97,7 @@ private lemma nat_add_one_le_prime_pow {p k : ℕ} (hp : 2 ≤ p) {eps : ℝ} (h
   calc ((k + 1 : ℕ) : ℝ)
       ≤ (1 / delta) * Real.exp ((k : ℝ) * delta) := h3
     _ ≤ (1 / delta) * (p : ℝ) ^ ((k : ℝ) * eps) := by gcongr
+
 
 /-- Elementary O_eps(n^eps) divisor bound. -/
 theorem divisor_card_le_rpow {eps : ℝ} (heps : 0 < eps) :
@@ -211,6 +218,7 @@ theorem divisor_card_le_rpow {eps : ℝ} (heps : 0 < eps) :
     _ ≤ C * ∏ p ∈ n.primeFactors, (p : ℝ) ^ ((n.factorization p : ℝ) * eps) := by
         gcongr
 
+
 private lemma mem_signedDivisors_of_dvd {z : ℤ} {N : ℕ} (_hz : z ≠ 0) (hdvd : z.natAbs ∣ N)
     (hN : N ≠ 0) :
     z ∈ (N.divisors ×ˢ ({1, -1} : Finset ℤ)).image (fun p => (p.1 : ℤ) * p.2) := by
@@ -222,12 +230,14 @@ private lemma mem_signedDivisors_of_dvd {z : ℤ} {N : ℕ} (_hz : z ≠ 0) (hdv
   · refine ⟨(z.natAbs, -1), Finset.mem_product.mpr ⟨hmem_div, by simp⟩, ?_⟩
     linarith [hz_neg]
 
+
 /-- Fiber of triples (y1, x2, y2) in A^3 for fixed x1 and (l, c). -/
 def fiberTriples (A : Finset ℤ) (x1 l c : ℤ) : Finset (ℤ × ℤ × ℤ) :=
   (A ×ˢ A ×ˢ A).filter (fun t =>
     t.2.2 < t.2.1 ∧
     x1 - t.1 + t.2.1 - t.2.2 = l ∧
     x1 ^ 3 - t.1 ^ 3 + t.2.1 ^ 3 - t.2.2 ^ 3 = c)
+
 
 /-- Nondegenerate branch bound for fixed x1: when (l - x1)^3 - c + x1^3 != 0,
     the fiber size is at most C * M^eps. -/
@@ -355,6 +365,7 @@ theorem fixed_x1_nondeg_fiber_card_le {eps : ℝ} (heps : 0 < eps) :
   · rw [Finset.not_nonempty_iff_eq_empty.mp hnonempty, Finset.card_empty, Nat.cast_zero]
     positivity
 
+
 /-- Fixed-x1 fiber bound: for A subseteq Icc 1 M, x1 in A, and any (l, c),
     the number of (y1, x2, y2) in A^3 with x2 > y2 and moment sums (l, c)
     is at most C * M^eps * A.card. -/
@@ -405,6 +416,7 @@ theorem fixed_x1_fiber_card_le {eps : ℝ} (heps : 0 < eps) :
             _ = C * (M : ℝ) ^ eps * 1 := by ring
       _ ≤ C * (M : ℝ) ^ eps * (A.card : ℝ) := by gcongr
 
+
 /-- Full two-chord representation set for target (l, c), storing (x1, y1, x2, y2). -/
 def R2Set (A : Finset ℤ) (l c : ℤ) : Finset (ℤ × ℤ × ℤ × ℤ) :=
   (A ×ˢ A ×ˢ A ×ˢ A).filter (fun q =>
@@ -412,13 +424,16 @@ def R2Set (A : Finset ℤ) (l c : ℤ) : Finset (ℤ × ℤ × ℤ × ℤ) :=
     q.1 - q.2.1 + q.2.2.1 - q.2.2.2 = l ∧
     q.1 ^ 3 - q.2.1 ^ 3 + q.2.2.1 ^ 3 - q.2.2.2 ^ 3 = c)
 
+
 /-- Representation count R_2(l, c). -/
 def R2 (A : Finset ℤ) (l c : ℤ) : ℕ :=
   (R2Set A l c).card
 
+
 /-- Total ordered cubic chord count S on A. -/
 def chordCount (A : Finset ℤ) : ℕ :=
   ((A ×ˢ A).filter (fun p => p.2 < p.1)).card
+
 
 /-- Total fiber upper bound: R_2(l, c) <= C_eps * M^eps * |A| for all (l, c). -/
 theorem R2_le_rpow_mul_card {eps : ℝ} (heps : 0 < eps) :
@@ -533,6 +548,7 @@ theorem R2_le_rpow_mul_card {eps : ℝ} (heps : 0 < eps) :
         nlinarith
     _ = C * (M : ℝ) ^ eps * (A.card : ℝ) := by ring
 
+
 /-- Energy corollary: summing R_2(l, c)^2 over any finite target set T is bounded by
     C_eps * M^eps * |A| * S^2, where S = chordCount A. -/
 theorem R2_sq_sum_le {eps : ℝ} (heps : 0 < eps) :
@@ -586,5 +602,6 @@ theorem R2_sq_sum_le {eps : ℝ} (heps : 0 < eps) :
           rw [← Finset.mul_sum]
     _ ≤ (C * (M : ℝ) ^ eps * (A.card : ℝ)) * (chordCount A : ℝ) ^ 2 := by
           gcongr
+
 
 end TwoMomentSumDivisorBound

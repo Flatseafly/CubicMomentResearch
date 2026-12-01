@@ -1,6 +1,8 @@
 import Mathlib
 
+
 namespace GoldbachEighthMoment.Rounds35to40
+
 
 /-- **Round 35 Theorem 49 (Hu Surface Identity)**:
 For any integers `x, y`, writing `h = x - y`, `s = x^2 - y^2`, `z = x^3 - y^3`,
@@ -8,6 +10,7 @@ we have `4 * h * z = 3 * s^2 + h^4`. -/
 theorem hu_surface_identity (x y : ℤ) :
     4 * (x - y) * (x ^ 3 - y ^ 3) = 3 * (x ^ 2 - y ^ 2) ^ 2 + (x - y) ^ 4 := by
   ring
+
 
 /-- **Round 35 Theorem 50 (Four-Cross-Difference Identity)**:
 For any two chords `(x₁, y₁)` and `(x₂, y₂)` with
@@ -20,6 +23,7 @@ theorem four_cross_diff_identity (x₁ y₁ x₂ y₂ : ℤ) :
       - ((x₁ - y₁) - (x₂ - y₂)) ^ 4
     = -12 * (x₁ - y₁) * (x₁ - x₂) * (y₂ - y₁) * (y₂ - x₂) := by
   ring
+
 
 /-- **Round 36 Theorem 52 (Block-Slope Second-Moment Elimination, Eq. 378)**:
 Writing `xᵢ = Bᵢ + uᵢ`, `yᵢ = Bᵢ + vᵢ`, `hᵢ = uᵢ - vᵢ`, `dᵢ = uᵢ^2 - vᵢ^2`, `eᵢ = uᵢ^3 - vᵢ^3`,
@@ -40,6 +44,7 @@ theorem block_slope_elimination (B₁ B₂ u₁ v₁ u₂ v₂ : ℤ) :
       3 * (B₂ - B₁) * (d₁ + d₂) + 2 * (e₂ - e₁) := by
   ring
 
+
 /-- **Round 36 Theorem 53 (Two-Edge Quadratic Norm Identity)**:
 For `h₁ = x₁ - y₁`, `s₁ = x₁ + y₁`, `h₂ = x₂ - y₂`, `s₂ = x₂ + y₂`,
 `3 * h₁ * s₁^2 - 3 * h₂ * s₂^2 = 4 * ((x₁^3 - y₁^3) - (x₂^3 - y₂^3)) - h₁^3 + h₂^3`. -/
@@ -47,6 +52,7 @@ theorem two_edge_quadratic_norm_eq (x₁ y₁ x₂ y₂ : ℤ) :
     3 * (x₁ - y₁) * (x₁ + y₁) ^ 2 - 3 * (x₂ - y₂) * (x₂ + y₂) ^ 2 =
       4 * ((x₁ ^ 3 - y₁ ^ 3) - (x₂ ^ 3 - y₂ ^ 3)) - (x₁ - y₁) ^ 3 + (x₂ - y₂) ^ 3 := by
   ring
+
 
 /-- **Round 37 Theorem 56 (Single-Horizontal-Coordinate Sifting Identity)**:
 If two chords `(x, y)` and `(x', y')` share the same horizontal span `x - y = h` and `x' - y' = h`,
@@ -58,6 +64,7 @@ theorem same_h_cubic_diff_factor {x y x' y' h : ℤ}
   have h2 : x' = y' + h := by linarith
   rw [h1, h2]
   ring
+
 
 /-- **Round 37 Theorem 56 (Divisibility & Coordinate Recovery)**:
 Under `x - y = h` and `x' - y' = h` with `(x^3 - y^3) - (x'^3 - y'^3) = Δz`,
@@ -71,10 +78,12 @@ theorem same_h_sifting_dvd_and_inj {x y x' y' h Δz : ℤ}
   rw [hz] at hid
   refine ⟨⟨3 * h * (y + y' + h), by linarith⟩, ⟨3 * h * (y - y'), by linarith⟩⟩
 
+
 theorem same_h_unique_of_factors {y y' h d1 d2 : ℤ}
     (hd1 : y - y' = d1) (hd2 : y + y' + h = d2) :
     2 * y = d1 + d2 - h ∧ 2 * y' = d2 - d1 - h := by
   refine ⟨by linarith, by linarith⟩
+
 
 /-- **Round 39 Theorem 72 (Three-Factor Collision Identity)**:
 For fixed `(v, s, Z)` and `(w', v', w)` satisfying `w' - v' - w = s - v` and
@@ -93,6 +102,7 @@ theorem three_factor_collision_identity {v s Z w' v' w : ℤ}
       _ = Z - v ^ 3 := h3
   rw [← hid, ha, hc]
 
+
 /-- **Round 39 Theorem 72 (Non-degeneracy for Distinct Positive Roots)**:
 If `v', w > 0` and `w' ≠ v'`, `w' ≠ w`, then `3 * (w' - v') * (w' - w) * (-v' - w) ≠ 0`,
 so the RHS `(s - v)^3 - (Z - v^3)` is nonzero, and `(w' - v', w' - w, -v' - w)`
@@ -106,12 +116,14 @@ theorem three_factor_nonzero_of_pos_distinct {w' v' w : ℤ}
   have hc : -v' - w ≠ 0 := by linarith
   exact mul_ne_zero (mul_ne_zero (mul_ne_zero (by norm_num) ha) hb) hc
 
+
 theorem eq_of_three_factor_diffs {w₁' v₁' w₁ w₂' v₂' w₂ : ℤ}
     (h1 : w₁' - v₁' = w₂' - v₂')
     (h2 : w₁' - w₁ = w₂' - w₂)
     (h3 : -v₁' - w₁ = -v₂' - w₂) :
     w₁' = w₂' ∧ v₁' = v₂' ∧ w₁ = w₂ := by
   refine ⟨by linarith, by linarith, by linarith⟩
+
 
 /-- **Round 40 Theorem 80 (Cubic-Shift Second-Moment Divisibility & Recovery)**:
 If `t + x^3 = p₁` and `t + y^3 = p₂` with `x ≠ y`, then
@@ -126,6 +138,7 @@ theorem cubic_shift_diff_factor {t x y p₁ p₂ : ℤ}
     _ = (t + x ^ 3) - (t + y ^ 3) := by ring
     _ = p₁ - p₂ := by rw [h1, h2]
 
+
 theorem cubic_shift_ne_of_pos_ne {t x y p₁ p₂ : ℤ}
     (hx : 0 < x) (hy : 0 < y) (hne : x ≠ y)
     (h1 : t + x ^ 3 = p₁) (h2 : t + y ^ 3 = p₂) :
@@ -137,6 +150,7 @@ theorem cubic_shift_ne_of_pos_ne {t x y p₁ p₂ : ℤ}
   intro hp
   rw [hp, sub_self] at hid
   exact hmul hid
+
 
 theorem cubic_shift_pos_unique {x₁ y₁ x₂ y₂ : ℤ}
     (hx1 : 0 < x₁) (hy2 : 0 < y₂)
@@ -159,6 +173,7 @@ theorem cubic_shift_pos_unique {x₁ y₁ x₂ y₂ : ℤ}
     exact ⟨by linarith, hy⟩
   · exact absurd h0 hpos
 
+
 /-- **Round 40 Theorem 83 (Double-Short-Chord, Double-Parent-Chord Identity, Eqs. 593–595)**:
 With `a = v - v'`, `b = w - w'`, `g = v - w`, `gp = v' - w'`,
 `P = v + v'`, `R = w + w'`, `Δ = R - P`, `s = a - b`,
@@ -178,6 +193,7 @@ theorem double_parent_chord_relations (v v' w w' : ℤ) :
     (-(Δ) = g + gp) ∧ (s = g - gp) ∧ (4 * g * gp = Δ ^ 2 - s ^ 2) := by
   refine ⟨by ring, by ring, by ring⟩
 
+
 theorem double_parent_norm_identity (v v' w w' : ℤ) :
     let a := v - v'
     let b := w - w'
@@ -188,6 +204,7 @@ theorem double_parent_norm_identity (v v' w w' : ℤ) :
     let μ := (v ^ 2 - v' ^ 2) - (w ^ 2 - w' ^ 2)
     3 * μ ^ 2 = 4 * s * Z - s ^ 4 + 12 * a * b * g * gp := by
   ring
+
 
 theorem double_parent_shear_norm_identity (v v' w w' : ℤ) :
     let a := v - v'
@@ -200,6 +217,7 @@ theorem double_parent_shear_norm_identity (v v' w w' : ℤ) :
     3 * (s * P - b * Δ) ^ 2 = 4 * s * Z - s ^ 4 + 3 * a * b * (Δ ^ 2 - s ^ 2) := by
   ring
 
+
 /-- **Round 40 Eq. 613 (Cubic Curve for Continuation `(u', Y)`)**:
 If `v'^3 - w'^3 = t + u'^3`, `gp = v' - w'`, `Y = v' + w'`, then
 `3 * gp * Y^2 - 4 * u'^3 = 4 * t - gp^3`. -/
@@ -210,5 +228,6 @@ theorem continuation_cubic_curve {v' w' t u' : ℤ}
     3 * gp * Y ^ 2 - 4 * u' ^ 3 = 4 * t - gp ^ 3 := by
   have hid : 4 * (v' ^ 3 - w' ^ 3) = (v' - w') * (3 * (v' + w') ^ 2 + (v' - w') ^ 2) := by ring
   linarith
+
 
 end GoldbachEighthMoment.Rounds35to40
