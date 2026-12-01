@@ -1,0 +1,15 @@
+# Lean Toolchain & Verification Record
+- **Lean Version**: `4.36.0` (Mathlib4)
+- **Allowed Axioms**: `[propext, Classical.choice, Quot.sound]` only.
+- **Forbidden Tokens**: `"`, `«`, `»`, `%`, `sorry`, `admit`, `axiom`, `native_decide`, `set_option`, non-`@[simp]` attributes, `#check`, `#eval`, `#print`.
+- **Verified Toolkit Modules (0 sorry, 0 forbidden tokens)**:
+  - `FourDistinctBlockSpectrum.lean`
+  - `CubicChordFiniteDiff.lean`
+  - `RatioChordAndGcdBudget.lean`
+  - `ParametricBlockChordSplit.lean`
+  - `ThreeMomentDivisorBound.lean`
+  - `TwoMomentSumDivisorBound.lean`
+  - `Rounds30to32Core.lean`
+  - `Rounds33to34Core.lean`
+  - `Rounds35to40Core.lean`
+- **Reference Signature**: `Cut5b31165d.lean` (`h2` is the target residual).

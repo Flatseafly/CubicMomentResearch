@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    "Depth0_h2",
+    "Unweighted_E4P",
+    "Weighted_L8_l85",
+    "Frozen_5b31165d",
+    "T24",
+    "T38",
+    "T46_T50",
+    "Orth_ThmA_B4",
+    "Orth_ThmD",
+    "T53_T60"
+  ],
+  "edges": [
+    {
+      "from": "Unweighted_E4P",
+      "to": "Depth0_h2",
+      "via": "Audit_ThmA"
+    },
+    {
+      "from": "Weighted_L8_l85",
+      "to": "Unweighted_E4P",
+      "via": "Audit_Sec10"
+    },
+    {
+      "from": "T24",
+      "to": "Frozen_5b31165d",
+      "via": "equiv"
+    },
+    {
+      "from": "T38",
+      "to": "Frozen_5b31165d",
+      "via": "contradiction"
+    },
+    {
+      "from": "T46_T50",
+      "to": "Frozen_5b31165d",
+      "via": "divisibility_strip"
+    },
+    {
+      "from": "Orth_ThmA_B4",
+      "to": "Frozen_5b31165d",
+      "via": "near_diff_strip"
+    },
+    {
+      "from": "Orth_ThmD",
+      "to": "Frozen_5b31165d",
+      "via": "prime_pool_equiv"
+    },
+    {
+      "from": "T38",
+      "to": "T53_T60",
+      "via": "Markoff_and_capacity_contraction"
+    }
+  ],
+  "warning": "No naive Q^4 * E(r) edge from Frozen_5b31165d to Depth0_h2; upward assembly is handled by upstream platform cuts (Depths 0-7)."
+}

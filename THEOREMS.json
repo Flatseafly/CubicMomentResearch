@@ -1,0 +1,151 @@
+[
+  {
+    "id": "Audit_ThmA",
+    "status": "verified",
+    "track": "Depth0_h2",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "E_{4,P}(A) = |V_P(A;M)| + O_{P,eps}(M^eps N^5)",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "Audit_ThmB",
+    "status": "verified",
+    "track": "Depth0_h2",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "sup_h J_{s,P}(A;h) << M^eps N^{2s-3}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "Audit_Sec10",
+    "status": "verified",
+    "track": "Depth0_h2",
+    "assumptions": [
+      "deg(P)=3"
+    ],
+    "conclusion": "Depth0 <-> ||T_P a||_{L^8} << M^eps ||a||_{l^{8/5}}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "T24",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales"
+    ],
+    "conclusion": "E(r) << M^eps N^{5-delta} <-> T_ne(r_*) << M^eps N^{10/3-eta}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "T38",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "Reiher_Schoen_2024"
+    ],
+    "conclusion": "E(r)>=N^{5-delta} -> |kC-kC| << SN^{8k*delta+o(1)}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "T39_T40",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "coprime(a,b)"
+    ],
+    "conclusion": "E(r) << M^eps (N^4 + S^2 |H_{a,b}|)",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "T42_T44",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "common_window_H",
+      "template_size << N^{1079/1200}"
+    ],
+    "conclusion": "E(r) << M^eps N^{5-1/1500}",
+    "lean_verified": false,
+    "global_exponent_gain": 0.000667
+  },
+  {
+    "id": "T46_T50",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "frozen_scales",
+      "Eisenstein_Z[omega]"
+    ],
+    "conclusion": "Strips gcd(x,y)>=N^{28/75}, gcd(|h_i|,|d_j|)>=N^{3/100}, rad(gcd(|d_i|,|d_j|))>=N^{221/300} (N^{9/100} in common window) to N^{5-1/100+eps}",
+    "lean_verified": false,
+    "global_exponent_gain": 0.01
+  },
+  {
+    "id": "Orth_ThmA_B4",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "B0<=x,y<=M",
+      "0<|x-y|<=H"
+    ],
+    "conclusion": "Strips all |d_i +- d_j| <= N^{19/6} to N^{5-397/900+eps}",
+    "lean_verified": false,
+    "global_exponent_gain": 0.441111
+  },
+  {
+    "id": "Orth_ThmD",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "P={2H<=p<=4H, p=2 mod 3}"
+    ],
+    "conclusion": "0 <= avg_p E_p(r) - E(r) << N^{5-1/100} log N",
+    "lean_verified": false,
+    "global_exponent_gain": 0.01
+  },
+  {
+    "id": "T53_T59",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "T38_high_energy"
+    ],
+    "conclusion": "Forces >= N^{47/100-o(1)} fiber on product-dominated Markoff surface with 3 squarefree kernels > N^{9/20}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "T60",
+    "status": "verified",
+    "track": "Frozen_5b31165d",
+    "assumptions": [
+      "common_window_H",
+      "T38_high_energy"
+    ],
+    "conclusion": "A_2(r_3) << M^eps N^{263/300+o(1)}; Markoff threshold reduced to N^{19/75}",
+    "lean_verified": false,
+    "global_exponent_gain": 0
+  },
+  {
+    "id": "Lean_Toolkits_v2",
+    "status": "verified",
+    "track": "Lean_4.36.0",
+    "assumptions": [
+      "Mathlib"
+    ],
+    "conclusion": "9 zero-sorry modules (FourDistinctBlockSpectrum, CubicChordFiniteDiff, RatioChordAndGcdBudget, DivisorBounds, etc.)",
+    "lean_verified": true,
+    "global_exponent_gain": 0
+  }
+]
