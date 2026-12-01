@@ -1,6 +1,8 @@
 import json
 import os
 import pathlib
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -36,9 +38,18 @@ def get_access_token() -> str:
 
 
 def gdrive_get(url: str, access_token: str) -> bytes:
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {access_token}"})
-    with urllib.request.urlopen(req) as resp:
-        return resp.read()
+    delay = 5
+    for attempt in range(6):
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {access_token}"})
+        try:
+            with urllib.request.urlopen(req) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429, 500, 502, 503) and attempt < 5:
+                time.sleep(delay)
+                delay = min(delay * 2, 60)
+                continue
+            raise
 
 
 def list_children(folder_id: str, access_token: str) -> list[dict]:
