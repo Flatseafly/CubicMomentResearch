@@ -1,0 +1,63 @@
+{
+  "snapshot_id": "CMR-CP01-EXTENSION-AB-20261202",
+  "revision": 12,
+  "parent_snapshot_id": "CMR-EXP-GEN3-FINAL-03-CP01-20261202",
+  "parent_revision": 11,
+  "status": "EXT_AB_CLOSED / PAPER_MATH_AUDITED / CARBON_IN_PROGRESS_USER_REPORTED / GLOBAL_TARGET_OPEN",
+  "audit_report_ref": "Rounds/AUDIT_CP01_EXTENSION_AB.md",
+  "replay_evidence_ref": "Experiments/TARGETED_R1_AUDIT_EVIDENCE/EVIDENCE_MANIFEST.json",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_CP01_EXT_AB_20261202.zip",
+    "theorems": "THEOREMS_CP01_EXT_AB_20261202.json",
+    "dependencies": "DEPENDENCIES_CP01_EXT_AB_20261202.json",
+    "manifest": "MANIFEST_CP01_EXT_AB_20261202.json",
+    "audit": "AUDIT_CP01_EXTENSION_AB.md"
+  },
+  "dispatch_state": {
+    "Targeted_R1_A": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_B": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_C": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_D": "CLOSED_PARTIAL_CONSUMABLE",
+    "D3_SFR_HIGH_001": "OPEN_EQUIVALENT_OLD_CUTOFF",
+    "D3_LV": "OPEN_STANDBY_SUPERSEDED",
+    "HRPC_D_RES": "OPEN_STANDBY",
+    "PureInterConductorCancellation": "STOP_LOSS",
+    "Expert_3_Atlas": "PAUSED_USER_AUTHORIZATION_REQUIRED",
+    "Expert_4_Carbon": "IN_PROGRESS_USER_REPORTED_NO_RESULT",
+    "Targeted_R2": "CLOSED",
+    "Regular_Proof_Mode": "FROZEN",
+    "Lean_Additions": "FROZEN",
+    "target_exponent_gain": 0,
+    "D3_LV2": "OPEN_PRIORITY",
+    "Targeted_R2_A": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "Targeted_R2_B": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "Targeted_R2_C": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "D3_LV2_A_RES": "OPEN_OLDER_CUTOFF",
+    "D3_LV2_B_RES": "OPEN",
+    "D3_SFR_HIGH_R2": "OPEN_PRIORITY_RETURN_TARGET",
+    "conditional_target_exponent_gain": 0.01,
+    "Atlas_CP01": "CLOSED_OUTCOME_C_ACCEPTED",
+    "D3_LV2_A_RES_CP01": "OPEN",
+    "D3_LV2_JOINT_RES_CP01": "OPEN_OLDER_CUTOFF",
+    "CP01_EXTENSION_A": "CLOSED_MATH_AUDITED",
+    "CP01_EXTENSION_B": "CLOSED_MATH_AUDITED",
+    "D3_LV2_JOINT_RES_CP01_EXT_AB": "OPEN_SUFFICIENT_ALTERNATIVE"
+  },
+  "theorem_count": 119,
+  "dependency_nodes": 103,
+  "dependency_edges": 130,
+  "dispatch_windows": [
+    "Carbon_INDEPENDENT_RETURN_01"
+  ],
+  "dispatch_ref": null,
+  "handoff_ref": null,
+  "integrity_policy": "Incremental archive from revision 11; no hash recalculation, Lean compile or experimental replay.",
+  "source_reports": {
+    "A": "Rounds/TARGETED_R2_OUT_A.md",
+    "B": "Rounds/TARGETED_R2_OUT_B.md",
+    "C": "Rounds/TARGETED_R2_OUT_C.md",
+    "Atlas_CP01": "Rounds/EXP_GEN3_FINAL_03_Expert3_CHECKPOINT_01.md",
+    "CP01_EXT_A": "Rounds/CP01_EXTENSION_OUT_A.md",
+    "CP01_EXT_B": "Rounds/CP01_EXTENSION_OUT_B.md"
+  }
+}

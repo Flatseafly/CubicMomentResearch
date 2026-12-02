@@ -1,0 +1,1071 @@
+{
+  "nodes": [
+    {
+      "id": "Depth0_h2",
+      "track": "Depth0_h2",
+      "status": "baseline"
+    },
+    {
+      "id": "Unweighted_E4P",
+      "track": "Depth0_h2",
+      "status": "baseline"
+    },
+    {
+      "id": "Weighted_L8_l85",
+      "track": "Depth0_h2",
+      "status": "baseline"
+    },
+    {
+      "id": "Frozen_5b31165d",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "T24",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "T38",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "T46_T50",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "Orth_ThmA_B4",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "Orth_ThmD",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "T53_T60",
+      "track": "Frozen_5b31165d",
+      "status": "baseline"
+    },
+    {
+      "id": "Nonnegative_DSJC_ExceptionalMass",
+      "track": "Depth0_h2",
+      "status": "paused_gen3_r1_bp_blocked"
+    },
+    {
+      "id": "WinC_R3_QuarticPrimeKernelStrip",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "LuckyPairs_RankGap",
+      "track": "Depth0_h2",
+      "status": "paused_gen2"
+    },
+    {
+      "id": "WinA_R3_ModularGraphCoverBarrier",
+      "track": "Depth0_h2",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "WinC_R3_OrderPreservingPartitionBarrier",
+      "track": "Depth0_h2",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "C6_Cubic_Frozen",
+      "track": "Frozen_5b31165d",
+      "status": "paused_gen1"
+    },
+    {
+      "id": "B_R3_CombTransferObstruction",
+      "track": "Frozen_5b31165d",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "Direct_High_Spectrum_Repulsion",
+      "track": "Depth0_h2",
+      "status": "open_gen3_active"
+    },
+    {
+      "id": "Blind_Discovery_Gen3",
+      "track": "Depth0_h2",
+      "status": "open_gen3_active"
+    },
+    {
+      "id": "Signed_R_high_light",
+      "track": "Depth0_h2",
+      "status": "open_unbridged_from_W_s"
+    },
+    {
+      "id": "A3_RationalArcDivisorLocalization",
+      "track": "Depth0_h2",
+      "status": "paused_budget_exhausted"
+    },
+    {
+      "id": "B1_CubicAPCapacity",
+      "track": "Depth0_h2",
+      "status": "auxiliary_candidate"
+    },
+    {
+      "id": "B2_CubicCubeModularProductSieve",
+      "track": "Depth0_h2",
+      "status": "audited_tool_frozen"
+    },
+    {
+      "id": "H2_ModResidueShortIntervalExtraction",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open_demoted"
+    },
+    {
+      "id": "WinC_G3R1_MellinSL2Barrier",
+      "track": "Depth0_h2",
+      "status": "obstruction_candidate"
+    },
+    {
+      "id": "WinB_G3R2_CoupledGraphExtraction",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "WinB_G3R2_SecondDiffFiberDispersion",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "B2_SharedDifferenceFiberRigidity",
+      "track": "Depth0_h2",
+      "status": "paused_stop_loss"
+    },
+    {
+      "id": "WinC_G3R2_H2Incompatibility",
+      "track": "Depth0_h2",
+      "status": "obstruction_audited"
+    },
+    {
+      "id": "WinC_G3R2_PrimitiveModCompressionSpanBarrier",
+      "track": "Depth0_h2",
+      "status": "counterexample_audited"
+    },
+    {
+      "id": "WinA_G3R2_DilatedCubicPeakCoverBarrier",
+      "track": "Depth0_h2",
+      "status": "counterexample_audited"
+    },
+    {
+      "id": "WinB_G3R3_JointPhysicalProjectionSieve",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "WinB_G3R3_SharedAnchorOverlapSeparation",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "JointOverlapReturn",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "WinB_G3R3_SidonOverlapObstruction",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "EXP_Gen3_R3_01_CoupledCommonYMatchingReduction",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "OracleCommonY_H",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "OracleCommonY_HStar",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "WinC_G3R3_OracleBoxDegeneracyScopeBarrier",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "WinC_G3R3_CommonYPolynomialParametricBarrier",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "LMCRC_ModResidueCompression",
+      "track": "Depth0_h2",
+      "status": "standby_discovery_only"
+    },
+    {
+      "id": "WinA_G3R3_R3B1_CubicResidueL32Control",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "WinA_G3R3_R3B2_IncompleteModPeriodPreimage",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "WinA_G3R3_R3B3_RealIntervalModBound",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "WinA_G3R3_R3B4_EffectiveModulusWindow",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "LMCRC_Hypothesis_R3_C",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "TTCN_TransversalMomentReduction",
+      "track": "Depth0_h2",
+      "status": "audited_tool_frozen"
+    },
+    {
+      "id": "TTCN_H1",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open_not_admitted"
+    },
+    {
+      "id": "WinC_G3R4_TTCNAverageAndScalarScopeAudit",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "Exp1_QuadCurve_ClosedOutcomeD",
+      "track": "Depth0_h2",
+      "status": "closed_outcome_d"
+    },
+    {
+      "id": "Exp2_RealCubicLift_ClosedOutcomeD",
+      "track": "Depth0_h2",
+      "status": "obstruction_audited"
+    },
+    {
+      "id": "Exp3_D3BFC_Core",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "Exp3_D3BFC_Hypothesis_D_eta",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "Exp3_D3BFC_Hypothesis_SFR",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "Exp4_HRPC_Core",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "Exp4_HRPC_Hypothesis_S1",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "Exp4_HRPC_T4_Return_3over80",
+      "track": "Depth0_h2",
+      "status": "standby_discovery_only"
+    },
+    {
+      "id": "Exp4_HRPC_T26_Return_1over2500",
+      "track": "Depth0_h2",
+      "status": "standby_discovery_only"
+    },
+    {
+      "id": "Exp4_HRPC_AntichainOnlyReduction",
+      "track": "Depth0_h2",
+      "status": "unproved_incomplete"
+    },
+    {
+      "id": "R1_A_DyadicCorrelationCompletion",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_A_IntersectionStationarySieve",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_A_ExceptionalConductorAndLVReturn",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "D3_LV",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open_standby_superseded"
+    },
+    {
+      "id": "R1_B_ParametricWeylLowConductor",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_BC_DyadicMassAndUniformVariation",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_B_CubicNormTailBound",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "D3_SFR_HIGH_001",
+      "track": "Depth0_h2",
+      "status": "open_equivalent_legacy_cutoff_given_C3"
+    },
+    {
+      "id": "R1_C_HalfModulusConvolutionAndLineBarrier",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "PureInterConductorCancellation_NoUniformPowerAdvantage",
+      "track": "Depth0_h2",
+      "status": "barrier_refuted"
+    },
+    {
+      "id": "R1_D_UniformNormAndPrimitiveRatioSieve",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_D_OrderedChordMomentFiberExtension",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_D_JointMomentAndRankPruning",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_D_MixedCenterWindow",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "R1_D_ResidualS1ConditionalReturn",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "HRPC_D_RES",
+      "track": "Depth0_h2",
+      "status": "open_audited_reduction_standby"
+    },
+    {
+      "id": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "Exp3_D3BFC_OptimizedValuationCutoffs",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "Exp3_D3BFC_LV2ConditionalReturn",
+      "track": "Depth0_h2",
+      "status": "independently_audited"
+    },
+    {
+      "id": "D3_LV2",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open_priority_residual_reduction"
+    },
+    {
+      "id": "R2_A_SignedLowBitStationarySieve",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_A_HighShiftValuationTail",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_A_DualGradientFiberRepair",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_A_LowBitActiveFiberCounterexample",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_B_DoubleEndpointQuadraticCount",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_B_SplitQuadraticKernelBudget",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_B_FarModeJointEndpointCount",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_C_DoubleDifferenceCurvature",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_C_StationaryBranchIntervalBound",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "R2_C_FejerLowConductorExtension",
+      "track": "Depth0_h2",
+      "status": "math_audited"
+    },
+    {
+      "id": "D3_LV2_A_RES",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "D3_LV2_B_RES",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open"
+    },
+    {
+      "id": "D3_SFR_HIGH_R2",
+      "track": "Depth0_h2",
+      "status": "hypothesis_open_priority_return_target"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Unweighted_E4P",
+      "to": "Depth0_h2",
+      "via": "Audit_ThmA",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Weighted_L8_l85",
+      "to": "Unweighted_E4P",
+      "via": "Audit_Sec10",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T24",
+      "to": "Frozen_5b31165d",
+      "via": "equiv",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T38",
+      "to": "Frozen_5b31165d",
+      "via": "contradiction",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T46_T50",
+      "to": "Frozen_5b31165d",
+      "via": "divisibility_strip",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Orth_ThmA_B4",
+      "to": "Frozen_5b31165d",
+      "via": "near_diff_strip",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Orth_ThmD",
+      "to": "Frozen_5b31165d",
+      "via": "prime_pool_equiv",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "T38",
+      "to": "T53_T60",
+      "via": "Markoff_and_capacity_contraction",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Nonnegative_DSJC_ExceptionalMass",
+      "to": "Unweighted_E4P",
+      "status": "open",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "WinC_R3_QuarticPrimeKernelStrip",
+      "to": "Nonnegative_DSJC_ExceptionalMass",
+      "status": "math_audited",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "LuckyPairs_RankGap",
+      "to": "Unweighted_E4P",
+      "status": "paused_N17_3_floor",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Direct_High_Spectrum_Repulsion",
+      "to": "Unweighted_E4P",
+      "status": "open",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "C6_Cubic_Frozen",
+      "to": "Frozen_5b31165d",
+      "status": "gap_1.665_paused",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "B_R3_CombTransferObstruction",
+      "to": "C6_Cubic_Frozen",
+      "status": "refutes_comb_transfer",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Blind_Discovery_Gen3",
+      "to": "Depth0_h2",
+      "status": "discovery_mode",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Nonnegative_DSJC_ExceptionalMass",
+      "to": "Signed_R_high_light",
+      "status": "no_certified_bridge",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "WinC_G3R1_MellinSL2Barrier",
+      "to": "Nonnegative_DSJC_ExceptionalMass",
+      "status": "blocks_direct_BP_transfer",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "A3_RationalArcDivisorLocalization",
+      "to": "Unweighted_E4P",
+      "status": "open_uncovered_tail_N6",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "B2_CubicCubeModularProductSieve",
+      "to": "Unweighted_E4P",
+      "status": "conditional_on_H2",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "H2_ModResidueShortIntervalExtraction",
+      "to": "B2_CubicCubeModularProductSieve",
+      "status": "hypothesis_open",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "B2_CubicCubeModularProductSieve",
+      "to": "WinB_G3R2_CoupledGraphExtraction",
+      "status": "math_audited",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "WinB_G3R2_CoupledGraphExtraction",
+      "to": "WinB_G3R2_SecondDiffFiberDispersion",
+      "status": "math_audited",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "WinB_G3R2_SecondDiffFiberDispersion",
+      "to": "B2_SharedDifferenceFiberRigidity",
+      "status": "math_audited_premise",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "B2_SharedDifferenceFiberRigidity",
+      "to": "Unweighted_E4P",
+      "status": "unverified_bridge",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "WinC_G3R2_H2Incompatibility",
+      "to": "H2_ModResidueShortIntervalExtraction",
+      "status": "blocks_4_scale_simultaneous",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "WinA_G3R2_DilatedCubicPeakCoverBarrier",
+      "to": "A3_RationalArcDivisorLocalization",
+      "status": "refutes_pointwise_cover_only",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "WinB_G3R3_JointPhysicalProjectionSieve",
+      "to": "WinB_G3R3_SharedAnchorOverlapSeparation",
+      "status": "independently_audited",
+      "edge_type": "supports"
+    },
+    {
+      "from": "WinB_G3R2_CoupledGraphExtraction",
+      "to": "WinB_G3R3_SharedAnchorOverlapSeparation",
+      "status": "independently_audited",
+      "edge_type": "conditional_implication"
+    },
+    {
+      "from": "WinB_G3R3_SharedAnchorOverlapSeparation",
+      "to": "B2_SharedDifferenceFiberRigidity",
+      "status": "requires_AND_JointOverlapReturn",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "JointOverlapReturn",
+      "to": "B2_SharedDifferenceFiberRigidity",
+      "status": "unverified_bridge",
+      "edge_type": "standby_leaf_J"
+    },
+    {
+      "from": "WinB_G3R3_SidonOverlapObstruction",
+      "to": "JointOverlapReturn",
+      "status": "refutes_without_S_growth",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "WinB_G3R2_CoupledGraphExtraction",
+      "to": "EXP_Gen3_R3_01_CoupledCommonYMatchingReduction",
+      "status": "independently_audited",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "EXP_Gen3_R3_01_CoupledCommonYMatchingReduction",
+      "to": "B2_SharedDifferenceFiberRigidity",
+      "status": "requires_AND_OracleCommonY_H",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "OracleCommonY_H",
+      "to": "B2_SharedDifferenceFiberRigidity",
+      "status": "unverified_bridge",
+      "edge_type": "standby_leaf_O"
+    },
+    {
+      "from": "OracleCommonY_HStar",
+      "to": "OracleCommonY_H",
+      "status": "proved_sufficient_implication",
+      "edge_type": "supports"
+    },
+    {
+      "from": "WinC_G3R3_OracleBoxDegeneracyScopeBarrier",
+      "to": "EXP_Gen3_R3_01_CoupledCommonYMatchingReduction",
+      "status": "resolved_by_oracle_original_weighted_overlap",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "WinC_G3R3_CommonYPolynomialParametricBarrier",
+      "to": "OracleCommonY_H",
+      "status": "blocks_fixed_degree_1param_poly_only",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "WinA_G3R3_R3B1_CubicResidueL32Control",
+      "to": "WinA_G3R3_R3B2_IncompleteModPeriodPreimage",
+      "status": "independently_audited",
+      "edge_type": "supports"
+    },
+    {
+      "from": "WinA_G3R3_R3B2_IncompleteModPeriodPreimage",
+      "to": "WinA_G3R3_R3B4_EffectiveModulusWindow",
+      "status": "independently_audited",
+      "edge_type": "supports"
+    },
+    {
+      "from": "WinA_G3R3_R3B3_RealIntervalModBound",
+      "to": "WinA_G3R3_R3B4_EffectiveModulusWindow",
+      "status": "independently_audited",
+      "edge_type": "supports"
+    },
+    {
+      "from": "LMCRC_Hypothesis_R3_C",
+      "to": "LMCRC_ModResidueCompression",
+      "status": "unverified_bridge",
+      "edge_type": "excludes_short_residue_only"
+    },
+    {
+      "from": "WinB_G3R3_JointPhysicalProjectionSieve",
+      "to": "TTCN_TransversalMomentReduction",
+      "status": "duplicate_confirmed_core",
+      "edge_type": "arithmetic_support"
+    },
+    {
+      "from": "TTCN_H1",
+      "to": "TTCN_TransversalMomentReduction",
+      "status": "unverified_bridge",
+      "edge_type": "standby_leaf_TTCN"
+    },
+    {
+      "from": "TTCN_TransversalMomentReduction",
+      "to": "Unweighted_E4P",
+      "status": "requires_AND_TTCN_H1",
+      "edge_type": "conditional_reduction_to_stage_5.99"
+    },
+    {
+      "from": "WinC_G3R4_TTCNAverageAndScalarScopeAudit",
+      "to": "TTCN_TransversalMomentReduction",
+      "status": "refutes_scalar_relaxation_only",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Exp1_QuadCurve_ClosedOutcomeD",
+      "to": "Unweighted_E4P",
+      "via": "Exp1_QuadCurve_ClosedOutcomeD_Summary",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Exp2_RealCubicLift_ClosedOutcomeD",
+      "to": "Unweighted_E4P",
+      "via": "Exp2_RealCubicLift_ClosedOutcomeD_Summary",
+      "status": "refutes_real_model_transfer_only",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Exp3_D3BFC_Core",
+      "to": "Unweighted_E4P",
+      "via": "Exp3_D3BFC_GlobalConditionalReturn",
+      "status": "requires_D_eta_or_SFR_pure_cubic_only",
+      "edge_type": "conditional_reduction_to_stage_5.99"
+    },
+    {
+      "from": "Exp3_D3BFC_Hypothesis_D_eta",
+      "to": "Exp3_D3BFC_Core",
+      "status": "unverified_bridge",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Exp3_D3BFC_Hypothesis_SFR",
+      "to": "Exp3_D3BFC_Core",
+      "status": "unverified_bridge",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Exp3_D3BFC_Hypothesis_D_eta",
+      "to": "Exp3_D3BFC_Hypothesis_SFR",
+      "status": "D_0.01_implies_SFR",
+      "edge_type": "conditional_implication"
+    },
+    {
+      "from": "Exp4_HRPC_Core",
+      "to": "Unweighted_E4P",
+      "via": "Exp4_HRPC_OrderedRankPartition",
+      "status": "requires_HRPC_S1",
+      "edge_type": "conditional_reduction_to_stage_5.99"
+    },
+    {
+      "from": "Exp4_HRPC_Hypothesis_S1",
+      "to": "Exp4_HRPC_Core",
+      "status": "unverified_bridge",
+      "edge_type": "unverified_bridge"
+    },
+    {
+      "from": "Exp4_HRPC_T4_Return_3over80",
+      "to": "Unweighted_E4P",
+      "status": "standby_conditional_delta_3_over_80",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "Exp4_HRPC_T26_Return_1over2500",
+      "to": "Unweighted_E4P",
+      "status": "standby_conditional_delta_1_over_2500",
+      "edge_type": "conditional_reduction"
+    },
+    {
+      "from": "Exp4_HRPC_AntichainOnlyReduction",
+      "to": "Exp4_HRPC_Core",
+      "via": "Audit_HRPC_AntichainOnlyReduction_Obstruction",
+      "status": "refutes_automatic_antichain_reduction",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Exp3_D3BFC_Core",
+      "to": "R1_A_DyadicCorrelationCompletion",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_DyadicCorrelationCompletion",
+      "to": "R1_A_IntersectionStationarySieve",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_IntersectionStationarySieve",
+      "to": "R1_A_ExceptionalConductorAndLVReturn",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "D3_LV",
+      "to": "Exp3_D3BFC_Hypothesis_D_eta",
+      "via": "R1_A_ExceptionalConductorAndLVReturn",
+      "status": "or_alternative_sufficient",
+      "edge_type": "conditional_implication"
+    },
+    {
+      "from": "R1_B_ParametricWeylLowConductor",
+      "to": "Exp3_D3BFC_Hypothesis_SFR",
+      "status": "low_conductor_prefix_paid",
+      "edge_type": "supports"
+    },
+    {
+      "from": "R1_BC_DyadicMassAndUniformVariation",
+      "to": "Exp3_D3BFC_Hypothesis_SFR",
+      "status": "c2_uniform_equivalence",
+      "edge_type": "supports"
+    },
+    {
+      "from": "D3_SFR_HIGH_001",
+      "to": "Exp3_D3BFC_Hypothesis_SFR",
+      "via": "R1_B_ParametricWeylLowConductor",
+      "status": "or_priority_target_iff_given_B1_C2",
+      "edge_type": "conditional_implication"
+    },
+    {
+      "from": "R1_B_CubicNormTailBound",
+      "to": "Exp3_D3BFC_Core",
+      "edge_type": "supports"
+    },
+    {
+      "from": "R1_C_HalfModulusConvolutionAndLineBarrier",
+      "to": "Exp3_D3BFC_Hypothesis_D_eta",
+      "status": "c1_ctarget_equivalent_reformulation",
+      "edge_type": "supports"
+    },
+    {
+      "from": "PureInterConductorCancellation_NoUniformPowerAdvantage",
+      "to": "Exp3_D3BFC_Hypothesis_SFR",
+      "via": "R1_BC_DyadicMassAndUniformVariation",
+      "status": "refutes_pure_interconductor_power_gain_only",
+      "edge_type": "obstruction_barrier"
+    },
+    {
+      "from": "Exp4_HRPC_Core",
+      "to": "R1_D_UniformNormAndPrimitiveRatioSieve",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_D_OrderedChordMomentFiberExtension",
+      "to": "R1_D_JointMomentAndRankPruning",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_D_OrderedChordMomentFiberExtension",
+      "to": "R1_D_MixedCenterWindow",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_D_UniformNormAndPrimitiveRatioSieve",
+      "to": "R1_D_ResidualS1ConditionalReturn",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_D_JointMomentAndRankPruning",
+      "to": "R1_D_ResidualS1ConditionalReturn",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "HRPC_D_RES",
+      "to": "Exp4_HRPC_Hypothesis_S1",
+      "via": "R1_D_ResidualS1ConditionalReturn",
+      "status": "or_standby_iff_S1",
+      "edge_type": "conditional_implication"
+    },
+    {
+      "from": "R1_A_DyadicCorrelationCompletion",
+      "to": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_IntersectionStationarySieve",
+      "to": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "to": "Exp3_D3BFC_OptimizedValuationCutoffs",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Exp3_D3BFC_OptimizedValuationCutoffs",
+      "to": "Exp3_D3BFC_LV2ConditionalReturn",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_ExceptionalConductorAndLVReturn",
+      "to": "Exp3_D3BFC_LV2ConditionalReturn",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "D3_LV2",
+      "to": "Exp3_D3BFC_LV2ConditionalReturn",
+      "edge_type": "unverified_bridge",
+      "status": "open_required_hypothesis"
+    },
+    {
+      "from": "Exp3_D3BFC_LV2ConditionalReturn",
+      "to": "D3_SFR_HIGH_001",
+      "edge_type": "conditional_implication",
+      "status": "requires_AND_D3_LV2_OR_alternative_routes",
+      "via": "D_0.01"
+    },
+    {
+      "from": "R1_A_DyadicCorrelationCompletion",
+      "to": "R2_A_SignedLowBitStationarySieve",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_A_SignedLowBitStationarySieve",
+      "to": "R2_A_HighShiftValuationTail",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "to": "R2_A_HighShiftValuationTail",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_A_SignedLowBitStationarySieve",
+      "to": "R2_A_DualGradientFiberRepair",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "to": "R2_A_DualGradientFiberRepair",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_IntersectionStationarySieve",
+      "to": "R2_A_LowBitActiveFiberCounterexample",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_DyadicCorrelationCompletion",
+      "to": "R2_B_DoubleEndpointQuadraticCount",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_A_IntersectionStationarySieve",
+      "to": "R2_B_DoubleEndpointQuadraticCount",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_D_UniformNormAndPrimitiveRatioSieve",
+      "to": "R2_B_DoubleEndpointQuadraticCount",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_B_DoubleEndpointQuadraticCount",
+      "to": "R2_B_SplitQuadraticKernelBudget",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_B_DoubleEndpointQuadraticCount",
+      "to": "R2_B_FarModeJointEndpointCount",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "Exp3_D3BFC_ShiftSummationKernelBound",
+      "to": "R2_B_FarModeJointEndpointCount",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_C_DoubleDifferenceCurvature",
+      "to": "R2_C_StationaryBranchIntervalBound",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R1_B_ParametricWeylLowConductor",
+      "to": "R2_C_StationaryBranchIntervalBound",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_C_StationaryBranchIntervalBound",
+      "to": "R2_C_FejerLowConductorExtension",
+      "edge_type": "proved_dependency"
+    },
+    {
+      "from": "R2_A_SignedLowBitStationarySieve",
+      "to": "D3_LV2_A_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "R2_A_HighShiftValuationTail",
+      "to": "D3_LV2_A_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "R2_A_DualGradientFiberRepair",
+      "to": "D3_LV2_A_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "R2_B_DoubleEndpointQuadraticCount",
+      "to": "D3_LV2_B_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "R2_B_SplitQuadraticKernelBudget",
+      "to": "D3_LV2_B_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "R2_B_FarModeJointEndpointCount",
+      "to": "D3_LV2_B_RES",
+      "edge_type": "reduction_support",
+      "status": "proved_support"
+    },
+    {
+      "from": "D3_LV2_A_RES",
+      "to": "D3_LV2",
+      "edge_type": "requires_AND_A_RES_B_RES",
+      "status": "open_required_hypothesis"
+    },
+    {
+      "from": "D3_LV2_B_RES",
+      "to": "D3_LV2",
+      "edge_type": "requires_AND_A_RES_B_RES",
+      "status": "open_required_hypothesis"
+    },
+    {
+      "from": "R2_C_FejerLowConductorExtension",
+      "to": "D3_SFR_HIGH_R2",
+      "edge_type": "low_prefix_paid",
+      "status": "proved_support"
+    },
+    {
+      "from": "D3_SFR_HIGH_R2",
+      "to": "D3_SFR_HIGH_001",
+      "edge_type": "conditional_implication_given_C3",
+      "status": "open_required_hypothesis"
+    }
+  ],
+  "warning": "UNVERIFIED RETURN CHAIN: Frozen_5b31165d -> Depth0_h2 has NO certified mathematical return theorem in this repo; upstream platform Depth 0-7 cuts are external/unverified. Track B is paused in Gen 3."
+}

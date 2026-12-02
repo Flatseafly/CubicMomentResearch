@@ -1,0 +1,3 @@
+# Atlas handoff — pause, not a new dispatch
+
+Checkpoint 01 accepted. Current revision 11. Read the new audit and original checkpoint report in this snapshot. No new long proof at the last user-indicated 29% quota; user must explicitly authorize next finite checkpoint after checking actual quota. If authorized later, prioritize genuine joint mode cancellation below the new tail cutoff, or direct SFR-high-R2. Do not rerun paid branches, claim A(f) bounded for arbitrary cutoffs, redo hashes, experiments or history. Complete one theorem with full proof and budget, upload next checkpoint under incremented filename in existing R2 folder, then stop. No automatic continuation.

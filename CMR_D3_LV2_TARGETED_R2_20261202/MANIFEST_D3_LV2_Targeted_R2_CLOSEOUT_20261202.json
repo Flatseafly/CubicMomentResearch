@@ -1,0 +1,53 @@
+{
+  "snapshot_id": "CMR-D3-LV2-TARGETED-R2-CLOSEOUT-20261202",
+  "revision": 10,
+  "parent_snapshot_id": "CMR-D3-LV2-TARGETED-R2-20261202",
+  "parent_revision": 9,
+  "status": "TARGETED_R2_CLOSED / PAPER_MATH_AUDITED / GLOBAL_TARGET_OPEN / EXPERT_QUOTA_PAUSE / FREEZE_REGULAR_PROOF_MODE",
+  "audit_report_ref": "Rounds/AUDIT_TARGETED_R2_20261202.md",
+  "replay_evidence_ref": "Experiments/TARGETED_R1_AUDIT_EVIDENCE/EVIDENCE_MANIFEST.json",
+  "authoritative_files": {
+    "archive": "CubicMomentResearch_D3_LV2_Targeted_R2_CLOSEOUT_20261202.zip",
+    "theorems": "THEOREMS_D3_LV2_Targeted_R2_CLOSEOUT_20261202.json",
+    "dependencies": "DEPENDENCIES_D3_LV2_Targeted_R2_CLOSEOUT_20261202.json",
+    "manifest": "MANIFEST_D3_LV2_Targeted_R2_CLOSEOUT_20261202.json",
+    "audit": "AUDIT_TARGETED_R2_20261202.md",
+    "handoff": "ATLAS_HANDOFF_TARGETED_R2_CLOSEOUT.md"
+  },
+  "dispatch_state": {
+    "Targeted_R1_A": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_B": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_C": "CLOSED_PARTIAL_CONSUMABLE",
+    "Targeted_R1_D": "CLOSED_PARTIAL_CONSUMABLE",
+    "D3_SFR_HIGH_001": "OPEN_EQUIVALENT_OLD_CUTOFF",
+    "D3_LV": "OPEN_STANDBY_SUPERSEDED",
+    "HRPC_D_RES": "OPEN_STANDBY",
+    "PureInterConductorCancellation": "STOP_LOSS",
+    "Expert_3_Atlas": "PAUSED_USER_AUTHORIZATION_REQUIRED",
+    "Expert_4_Carbon": "RESERVED_DO_NOT_INVOKE",
+    "Targeted_R2": "CLOSED",
+    "Regular_Proof_Mode": "FROZEN",
+    "Lean_Additions": "FROZEN",
+    "target_exponent_gain": 0,
+    "D3_LV2": "OPEN_PRIORITY",
+    "Targeted_R2_A": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "Targeted_R2_B": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "Targeted_R2_C": "CLOSED_PARTIAL_CONSUMABLE_MATH_AUDITED",
+    "D3_LV2_A_RES": "OPEN",
+    "D3_LV2_B_RES": "OPEN",
+    "D3_SFR_HIGH_R2": "OPEN_PRIORITY_RETURN_TARGET",
+    "conditional_target_exponent_gain": 0.01
+  },
+  "theorem_count": 111,
+  "dependency_nodes": 92,
+  "dependency_edges": 104,
+  "dispatch_windows": [],
+  "dispatch_ref": null,
+  "handoff_ref": "ATLAS_HANDOFF_TARGETED_R2_CLOSEOUT.md",
+  "integrity_policy": "No hash recalculation or verification for revision 10 per user instruction; revision 9 manifest retained in parent archive. Structural check of new records/edges only; no new numerical/Lean replay.",
+  "source_reports": {
+    "A": "Rounds/TARGETED_R2_OUT_A.md",
+    "B": "Rounds/TARGETED_R2_OUT_B.md",
+    "C": "Rounds/TARGETED_R2_OUT_C.md"
+  }
+}

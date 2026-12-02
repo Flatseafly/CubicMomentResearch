@@ -1,3 +1,67 @@
+# CMR-CP01-EXTENSION-AB-20261202 / revision 12
+
+# A/B 双窗纸笔审计通过，已联合消费。权威 ZIP：https\://drive.google.com/file/d/1tssz2K8wOMlTfimmOZJDRqHA7HfcAyKW/view
+
+# 审计：https\://docs.google.com/document/d/1-ID\_7ZFf\_Dkrile9ec01WeHVMIxUAcfY/edit
+
+# THEOREMS：https\://drive.google.com/file/d/17r-nzoe9s7E49tJKFx8HLl\_5QuDkgVTJ/view
+
+# DEPENDENCIES：https\://drive.google.com/file/d/13Xu4Hp9H97MkPHj3s0zp5GtoHbThYaTf/view
+
+# MANIFEST：https\://drive.google.com/file/d/1nK\_9honT1N8LpwAqM8lLpL2Gv1yWkadB/view
+
+# 记录119，节点103，边130。全部普通低赋值模式联合带符号尾部 U\_B=ceil(73j/200) 已支付；P\_easy 低部合法扣除，复杂 P\_hard 低部保留。D3\_LV2\_JOINT\_RES\_CP01\_EXT\_AB 开放；全局实际收益0，条件1/100。SFR-high-R2 不变。Carbon 正在独立研究（用户报告），未交付，不追加指令；Atlas 继续暂停；不自动启动普通窗或Lean。以下 revision 11 及之前均为历史。
+
+# 
+
+# CMR-EXP-GEN3-FINAL-03-CP01-20261202 / revision 11
+
+# Atlas Checkpoint 01 已通过独立纸笔审计，Outcome C；revision 10 及之前正文均为历史记录。
+
+# 权威 ZIP：https\://drive.google.com/file/d/1Qsxy1IJOSXTt0avMSvaGmSOhYWyXG4Ss/view
+
+# MANIFEST：https\://drive.google.com/file/d/1l22mMk6f-PhckBq8nv\_1K-miqnYMCdKy/view
+
+# THEOREMS：https\://drive.google.com/file/d/1-zr89FBATPAgRfx43b7\_wQQwoGtLnnHY/view
+
+# DEPENDENCIES：https\://drive.google.com/file/d/1pP\_Li-myzS1TR5w3QgB8gXM9fAKayhGK/view
+
+# 专家原稿：https\://docs.google.com/document/d/1Q3Vg9SnmUt6OZefqiWF\_F4uMA7tU8VJl/edit
+
+# 独立审核：https\://docs.google.com/document/d/1-6u2zv5eiRzeHroihWr7bA-NKRK9mQ1p/edit
+
+# 暂停交接：https\://docs.google.com/document/d/1muMXEnjK4GzsRxzhgJ-RVWZ2gMe78ReT/edit
+
+# 记录113，节点96，边116。新定理保留任意 f 的 Fourier A(f) 因子；三特殊赋值向量 u 尾部截止37j/100（原62j/125）。只认证联合带符号和；B49 及 SFR-high-R2 不变。D3\_LV2\_A\_RES\_CP01 与 D3\_LV2\_JOINT\_RES\_CP01 仍未证；实际全局收益0，条件1/100。专家3暂停，需用户明确授权并确认额度；29%为上次用户界面输入，非实时读数。Carbon保留，HRPC待机，普通Proof/Discovery/Lean冻结，无自动续轮。未重算哈希、Lean或实验。以下保留历史记录。
+
+# 
+
+# CMR-D3-LV2-TARGETED-R2-CLOSEOUT-20261202 / revision 10
+
+# 本轮权威快照及审计已发布；revision 9 正文以下均为历史记录。
+
+# 文件夹：https\://drive.google.com/drive/folders/1iM8kvdxblb8kRKVqA6q2GsvTU5frX3o5
+
+# ZIP：https\://drive.google.com/file/d/1dc5uV86I\_4kqO4PmjNylhdhhVeGLDGvt/view
+
+# MANIFEST：https\://drive.google.com/file/d/1cxtdWjZpwLs8GABWnufcxzhgq8du2AbP/view
+
+# THEOREMS：https\://drive.google.com/file/d/1-uLyT3e1vbs0TaNBK52CV\_aGmHDhwiC3/view
+
+# DEPENDENCIES：https\://drive.google.com/file/d/1P2UpEbCYgfdr7zKw\_v5lZYBkksRgUOGw/view
+
+# 终审：https\://docs.google.com/document/d/1W5jwdjs\_YRHaeGR3fa3LeJVx7uREp7UP/edit
+
+# Atlas 交接待授权：https\://docs.google.com/document/d/18whTvmtLJGONtG-twOSL9l-hYvBb1c81/edit
+
+# 三窗已关闭：PARTIAL\_CONSUMABLE / PAPER\_MATH\_AUDITED，9项局部正向定理及1项局部反例；全局实际收益0，条件1/100。未做Lean/新实验/哈希复验。
+
+# D3\_LV2\_A\_RES、D3\_LV2\_B\_RES 开放，分别获证是充分AND路径。D3\_SFR\_HIGH\_R2 优先OR路径，新低导子截止2878/1875。Atlas 暂停待用户授权及额度确认；Carbon保留；HRPC standby；常规Proof/Discovery/Lean冻结；无自动续轮。
+
+# 以下保留旧版历史记录。
+
+# 
+
 # 当前研究前沿（2026-12-02）
 
 # CMR-D3-LV2-TARGETED-R2-20261202 / revision 9
