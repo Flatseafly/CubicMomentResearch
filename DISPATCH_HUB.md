@@ -1,3 +1,23 @@
+# **CMR-REV13-RESEARCH-CLOSEOUT-20261202 / revision 13**
+
+# **D8 研究暂停、归档交接，原始 N^5 目标仍 OPEN；138 条记录（含数值、未审、反例等），123 节点，145 边。实际全局收益 0，旧纯/仿射立方临界条件收益 1/100 保持原作用域。Atlas 最新 Outcome C2 已纸笔审计；Carbon 部分接受；R1\_2 独立审计待完成。停止自动派发；新方向另建项目。**
+
+# **权威 ZIP：https\://drive.google.com/file/d/1jHWo6ZPYlNSMeuavpDv1gnqzbY5ZMQgi/view**
+
+# **MANIFEST：https\://drive.google.com/file/d/13bwF1cS8e6sQLEGy0\_NyC1j6jPlQCUy\_/view**
+
+# **THEOREMS：https\://drive.google.com/file/d/1ch2zTtGAf0qGz1uNcSS\_PQfMR6P\_6aOL/view**
+
+# **DEPENDENCIES：https\://drive.google.com/file/d/1VTxh-QgD9q0fNfI-XtSGgb53ky-J6JvL/view**
+
+# **归档审计：https\://docs.google.com/document/d/1EQpkZdgZH-Kd\_rGfIJgugFHHYMybKY4I/edit**
+
+# **社区交接候选包（尚未公开权限或发帖）：https\://drive.google.com/file/d/11V5tERIlLfD\_Q8l-3dJBd28x9b5Q6ch6/view**
+
+# **GitHub 公开源码仍为独立版本，未同步内部档案。以下 Revision 12 及之前保留为历史；以本段和 Revision 13 清单为准。**
+
+# 
+
 # **CMR-CP01-EXTENSION-AB-20261202 / revision 12**
 
 # **A/B 双窗纸笔审计通过，已联合消费。权威 ZIP：https\://drive.google.com/file/d/1tssz2K8wOMlTfimmOZJDRqHA7HfcAyKW/view**

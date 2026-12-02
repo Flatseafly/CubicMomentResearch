@@ -1,0 +1,52 @@
+{
+  "release": "CMR_Community_Release_20261202",
+  "baseline_revision": 13,
+  "d8_status": "OPEN",
+  "unconditional_global_exponent_gain": 0,
+  "files": [
+    {
+      "path": "01_D8_Equivalence_and_Integer_Branches.md",
+      "bytes": 24704
+    },
+    {
+      "path": "02_DK_Fiber.md",
+      "bytes": 2005
+    },
+    {
+      "path": "03_Public_Lean_Reuse.md",
+      "bytes": 2157
+    },
+    {
+      "path": "04_Dyadic_Shared_Residue_Second_Moment.md",
+      "bytes": 9519
+    },
+    {
+      "path": "05_Advanced_Tool_Index.md",
+      "bytes": 9958
+    },
+    {
+      "path": "06_Obstructions_and_Experiments.md",
+      "bytes": 1835
+    },
+    {
+      "path": "README.md",
+      "bytes": 5230
+    },
+    {
+      "path": "SOURCE_MAP.md",
+      "bytes": 2198
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 128
+    },
+    {
+      "path": "evidence/stdout.txt",
+      "bytes": 1178
+    },
+    {
+      "path": "evidence/verify.py",
+      "bytes": 7186
+    }
+  ]
+}

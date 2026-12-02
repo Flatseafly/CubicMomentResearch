@@ -1,0 +1,12 @@
+prime-power fibers=8562 nonempty=4344 with_singular_root=697 largest_exact_cover=3
+progression P=(1, 0, 0, 0) r=1 d=1 H=12 d_star=1 E4=535132 J4=432180 linear_differences=[-12, -6, 0, 6, 12]
+progression P=(3, 0, 0, 1) r=4 d=44 H=11 d_star=11 E4=266839 J4=266839 linear_differences=[0]
+progression P=(-1, 30, -300, 4) r=10 d=13 H=10 d_star=1 E4=213438 J4=194254 linear_differences=[-6, 0, 6]
+progression P=(2, -7, 3, 9) r=2 d=9 H=11 d_star=9 E4=266839 J4=266839 linear_differences=[0]
+value-cover width=8 eight_point_sets_covered=0 large_cells=0 distinct_value_pairs=88
+value-cover width=73 eight_point_sets_covered=652 large_cells=18 distinct_value_pairs=88
+value-cover width=400 eight_point_sets_covered=3003 large_cells=20 distinct_value_pairs=88
+two-scale K=13 unordered_pairs=78 legal_templates=78 primitive_legal=49 min_input_width=588 min_value_width=1191102192
+two-scale K=23 unordered_pairs=253 legal_templates=253 primitive_legal=160 min_input_width=1728 min_value_width=32508594432
+two-scale K=41 unordered_pairs=820 legal_templates=820 primitive_legal=510 min_input_width=5292 min_value_width=976384097136
+PASS (finite algebraic and counting checks only)
