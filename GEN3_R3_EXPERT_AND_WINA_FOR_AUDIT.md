@@ -76,7 +76,7 @@ Candidate（适合先做算术验证）： 对 (H) 中的每个共同坐标 \$y\
 # **Part 2: Window A (Gen3-R3｜True Blind Discovery Mode) — 完整逐行正文**
 
 研究状态：提出两条独立机制，得到若干无条件局部引理及一个定量条件归约；尚未完成全局指数节省证明，亦未构造出渐近反例。  
-本轮通过 Google Drive 成功读取了 [BLIND\_SEEDS.md](https://docs.google.com/document/d/1brI-ufO82ruv6pkm5f8xyhGvGKqSYG1-S0zhTzOd_Pw/edit)，对应 Snapshot ID `CMR-GEN3-R1-20261201`。没有搜索或读取同文件夹内其他文件，也没有读取目标输出文档。  
+本轮通过 Google Drive 成功读取了 [BLIND\_SEEDS.md](https://docs.google.com/document/d/1brI-ufO82ruv6pkm5f8xyhGvGKqSYG1-S0zhTzOd_Pw/edit)，对应 Snapshot ID CMR-GEN3-R1-20261201。没有搜索或读取同文件夹内其他文件，也没有读取目标输出文档。  
 以下推导以种子文档的数学定义为依据。由于没有与其他研究窗口的成果进行比对，新颖性属于独立提出意义上的新颖性，而非已核实的文献首创性。
 
 ## **一、研究靶心**
