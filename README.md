@@ -1,6 +1,6 @@
 # CubicMomentResearch
 
-Structured AI-assisted mathematical research repository for L-goldbach-polynomial-eighth-moment-support and L-goldbach-cut-5b31165ddb202c44682a5942.  
+Structured AI-assisted mathematical research repository for `L-goldbach-polynomial-eighth-moment-support` and `L-goldbach-cut-5b31165ddb202c44682a5942`.  
 [**Community research release (Revision 13\)**](https://github.com/Flatseafly/CubicMomentResearch/tree/main/CMR_Community_Release_20261202)  
 Curated public mathematical results, proofs, reusable Lean interfaces, obstructions and numerical evidence. D8 remains open; no unconditional global exponent gain. See the release directory for exact assumptions and verification levels. Historical research files are not all certified results.
 
@@ -10,6 +10,6 @@ Curated public mathematical results, proofs, reusable Lean interfaces, obstructi
 
 ## Three-Tier Context Loading
 
-- **L0 (Every window)**: TARGET.md, AGENTS.md, FRONTIER.md (or upload single file BOOTSTRAP\_L0.md).  
-- **L1 (By role)**: THEOREMS.json, DEPENDENCIES.json, DEAD\_ENDS.md, SUBPROBLEM\_FROZEN.md.  
-- **L2 (On demand)**: Lean/, Proofs/, Experiments/, EXPONENTS.py.
+- **L0 (Every window)**: `TARGET.md`, `AGENTS.md`, `FRONTIER.md` (or upload single file `BOOTSTRAP_L0.md`).  
+- **L1 (By role)**: `THEOREMS.json`, `DEPENDENCIES.json`, `DEAD_ENDS.md`, `SUBPROBLEM_FROZEN.md`.  
+- **L2 (On demand)**: `Lean/`, `Proofs/`, `Experiments/`, `EXPONENTS.py`.
